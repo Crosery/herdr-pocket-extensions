@@ -48,6 +48,7 @@ npm run validate
 
 ## 4. 安全与无障碍硬性约束
 
+- **仅控制配色与视觉，不修改字体**：主题包严禁覆盖 `--font-body` / `--font-cute` / `--font-mono` 等字体 Token，用户选择的 UI 字体与终端字体在任意主题切换下必须保持不变；
 - **仅允许白名单 CSS Token**：不允许任意 CSS 规则或 JS 脚本；所有值拒绝 `url(...)`、`@import`、`expression(...)`、`javascript:`、`data:` 及 `; { }` 注入字符；
 - **许可证兼容**：必须使用 AGPL-3.0 兼容的开源协议（推荐 `MIT`）；
 - **对比度底线（WCAG AA）**：

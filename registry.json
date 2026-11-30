@@ -11,62 +11,19 @@
   "updatedAt": "2026-11-30T00:00:00Z",
   "themes": [
     {
-      "id": "blush-pink",
-      "name": "Blush Pink",
-      "nameZh": "樱粉默认",
-      "version": "1.0.0",
-      "author": {
-        "name": "Herdr Pocket",
-        "url": "https://github.com/Crosery/herdr-pocket-themes"
-      },
-      "license": "MIT",
-      "description": "Herdr Pocket's signature warm blush pink & lavender light and dark theme.",
-      "descriptionZh": "Herdr Pocket 原生樱粉与浅紫设计语言，柔和通透、辨识度高。",
-      "tags": [
-        "default",
-        "pink",
-        "warm",
-        "light",
-        "dark"
-      ],
-      "featured": true,
-      "defaultMode": "light",
-      "modes": [
-        "light",
-        "dark"
-      ],
-      "preview": {
-        "light": {
-          "page": "#FBF4FC",
-          "surface": "#FFFFFF",
-          "primary": "#FF8FB3",
-          "ink": "#4A3B5C",
-          "accent": "#FFE3EC"
-        },
-        "dark": {
-          "page": "#1E1A26",
-          "surface": "#27212F",
-          "primary": "#FF7EA8",
-          "ink": "#F3EDF7",
-          "accent": "#4A2B3A"
-        }
-      },
-      "path": "themes/blush-pink/theme.json",
-      "sha256": "772a9ee1c7d51cb124cdb49950271b2d2a36d355a9406caa83e2f9f2c80af216"
-    },
-    {
       "id": "minimal-white",
       "name": "Minimal White",
       "nameZh": "极简纯白",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "author": {
         "name": "Herdr Pocket",
         "url": "https://github.com/Crosery/herdr-pocket-themes"
       },
       "license": "MIT",
-      "description": "Crisp paper-white minimalism with neutral grays and restrained cobalt accents, plus a matching carbon dark mode.",
-      "descriptionZh": "干净克制的极简纯白配色，纯白纸面搭配中性冷灰与蓝灰点缀，长时间编码零干扰。",
+      "description": "Default pure-white minimalism with crisp neutral surfaces and restrained cobalt accents, paired with a carbon dark mode.",
+      "descriptionZh": "默认极简纯白主题：纯白画布搭配克制中性灰与蓝灰点缀，浅色纯净通透、深色沉稳耐看。",
       "tags": [
+        "default",
         "minimal",
         "white",
         "clean",
@@ -81,10 +38,10 @@
       ],
       "preview": {
         "light": {
-          "page": "#F7F8FA",
+          "page": "#FFFFFF",
           "surface": "#FFFFFF",
           "primary": "#18181B",
-          "ink": "#18181B",
+          "ink": "#111827",
           "accent": "#EFF6FF"
         },
         "dark": {
@@ -96,7 +53,7 @@
         }
       },
       "path": "themes/minimal-white/theme.json",
-      "sha256": "a4755b50f51550f7e677b1376a71d3fdba2e3ca793cd3e09bee13d287a636e67"
+      "sha256": "adf25633409e82d54db45b07f1d0d37fbcd25be306078386f2e19095ca66a996"
     },
     {
       "id": "obsidian-slate",
@@ -140,6 +97,93 @@
       },
       "path": "themes/obsidian-slate/theme.json",
       "sha256": "78c39ee464a51b301276ddce7db0ecc7a23ea3d5e29c24f405048e36a8b4ff0c"
+    },
+    {
+      "id": "blush-pink",
+      "name": "Blush Pink",
+      "nameZh": "樱粉经典",
+      "version": "1.0.1",
+      "author": {
+        "name": "Herdr Pocket",
+        "url": "https://github.com/Crosery/herdr-pocket-themes"
+      },
+      "license": "MIT",
+      "description": "Herdr Pocket's classic warm blush pink & lavender light and dark theme.",
+      "descriptionZh": "Herdr Pocket 经典樱粉与浅紫设计语言，柔和通透、辨识度高。",
+      "tags": [
+        "classic",
+        "pink",
+        "warm",
+        "light",
+        "dark"
+      ],
+      "featured": true,
+      "defaultMode": "light",
+      "modes": [
+        "light",
+        "dark"
+      ],
+      "preview": {
+        "light": {
+          "page": "#FBF4FC",
+          "surface": "#FFFFFF",
+          "primary": "#FF8FB3",
+          "ink": "#4A3B5C",
+          "accent": "#FFE3EC"
+        },
+        "dark": {
+          "page": "#1E1A26",
+          "surface": "#27212F",
+          "primary": "#FF7EA8",
+          "ink": "#F3EDF7",
+          "accent": "#4A2B3A"
+        }
+      },
+      "path": "themes/blush-pink/theme.json",
+      "sha256": "305bc71683a109e8e428b9098f40ceda685dba65acf2ab80e24597b80e907b75"
+    },
+    {
+      "id": "github-clean",
+      "name": "GitHub Clean",
+      "nameZh": "GitHub 工程风",
+      "version": "1.0.0",
+      "author": {
+        "name": "Herdr Pocket",
+        "url": "https://github.com/Crosery/herdr-pocket-themes"
+      },
+      "license": "MIT",
+      "description": "GitHub Primer-inspired light and dark themes built for code reviews and long terminal sessions.",
+      "descriptionZh": "GitHub Primer 风格高清晰度配色，适合代码审阅与多终端长时间协作。",
+      "tags": [
+        "github",
+        "clean",
+        "minimal",
+        "classic"
+      ],
+      "featured": true,
+      "defaultMode": "light",
+      "modes": [
+        "light",
+        "dark"
+      ],
+      "preview": {
+        "light": {
+          "page": "#F6F8FA",
+          "surface": "#FFFFFF",
+          "primary": "#0969DA",
+          "ink": "#1F2328",
+          "accent": "#DDF4FF"
+        },
+        "dark": {
+          "page": "#0D1117",
+          "surface": "#161B22",
+          "primary": "#58A6FF",
+          "ink": "#E6EDF3",
+          "accent": "#1A2E47"
+        }
+      },
+      "path": "themes/github-clean/theme.json",
+      "sha256": "970eccda0205591cc50c906b5135c8a11aed868980e0e3a61e4d78dfabc98121"
     },
     {
       "id": "catppuccin",
@@ -230,6 +274,51 @@
       "sha256": "1ca5bd2bb5ce86ca7b55b01020afb194e1ced66d3b64726ad7e7af55d93e4c19"
     },
     {
+      "id": "one-dark",
+      "name": "One Dark Pro",
+      "nameZh": "One Dark 经典",
+      "version": "1.0.0",
+      "author": {
+        "name": "Herdr Pocket",
+        "url": "https://github.com/Crosery/herdr-pocket-themes"
+      },
+      "license": "MIT",
+      "description": "Classic Atom / VS Code One Dark Pro & One Light palette with crisp balanced syntax hues.",
+      "descriptionZh": "经典的 Atom / VS Code One Dark Pro 与 One Light 双模式配色，语法层次清晰、耐看顺眼。",
+      "tags": [
+        "one-dark",
+        "atom",
+        "vscode",
+        "classic",
+        "light",
+        "dark"
+      ],
+      "featured": true,
+      "defaultMode": "dark",
+      "modes": [
+        "light",
+        "dark"
+      ],
+      "preview": {
+        "light": {
+          "page": "#FAFAFA",
+          "surface": "#FFFFFF",
+          "primary": "#4078F2",
+          "ink": "#383A42",
+          "accent": "#E8F0FE"
+        },
+        "dark": {
+          "page": "#21252B",
+          "surface": "#282C34",
+          "primary": "#61AFEF",
+          "ink": "#ABB2BF",
+          "accent": "#2C384B"
+        }
+      },
+      "path": "themes/one-dark/theme.json",
+      "sha256": "ec1235241dcd7db8d826d6b7161fd81d28627e15fda1fc1d3adfb8130befbf4a"
+    },
+    {
       "id": "nord",
       "name": "Nord",
       "nameZh": "北欧极光",
@@ -273,92 +362,6 @@
       "sha256": "89fff173a59f446435239031fc5cba59956283ece9fa7fd76c837a75c2f9f2eb"
     },
     {
-      "id": "rose-pine",
-      "name": "Rosé Pine",
-      "nameZh": "松雾玫瑰",
-      "version": "1.0.0",
-      "author": {
-        "name": "Herdr Pocket",
-        "url": "https://github.com/Crosery/herdr-pocket-themes"
-      },
-      "license": "MIT",
-      "description": "All natural pine, faux fur and a bit of soho vibes — Dawn (light) and Main (dark).",
-      "descriptionZh": "松木、柔雾与暖金诗意调色，提供 Dawn 浅色与 Main 深色双版本。",
-      "tags": [
-        "rose-pine",
-        "warm",
-        "cozy",
-        "classic"
-      ],
-      "featured": false,
-      "defaultMode": "dark",
-      "modes": [
-        "light",
-        "dark"
-      ],
-      "preview": {
-        "light": {
-          "page": "#FAF4ED",
-          "surface": "#FFFAF3",
-          "primary": "#D7827E",
-          "ink": "#575279",
-          "accent": "#FBE8E6"
-        },
-        "dark": {
-          "page": "#191724",
-          "surface": "#1F1D2E",
-          "primary": "#EBBCBA",
-          "ink": "#E0DEF4",
-          "accent": "#3E2C36"
-        }
-      },
-      "path": "themes/rose-pine/theme.json",
-      "sha256": "feaefd2d46baa4c023b70cb65c00419689e6da4da1c34b043a4639e08bd8fd79"
-    },
-    {
-      "id": "github-clean",
-      "name": "GitHub Clean",
-      "nameZh": "GitHub 工程风",
-      "version": "1.0.0",
-      "author": {
-        "name": "Herdr Pocket",
-        "url": "https://github.com/Crosery/herdr-pocket-themes"
-      },
-      "license": "MIT",
-      "description": "GitHub Primer-inspired light and dark themes built for code reviews and long terminal sessions.",
-      "descriptionZh": "GitHub Primer 风格高清晰度配色，适合代码审阅与多终端长时间协作。",
-      "tags": [
-        "github",
-        "clean",
-        "minimal",
-        "classic"
-      ],
-      "featured": false,
-      "defaultMode": "light",
-      "modes": [
-        "light",
-        "dark"
-      ],
-      "preview": {
-        "light": {
-          "page": "#F6F8FA",
-          "surface": "#FFFFFF",
-          "primary": "#0969DA",
-          "ink": "#1F2328",
-          "accent": "#DDF4FF"
-        },
-        "dark": {
-          "page": "#0D1117",
-          "surface": "#161B22",
-          "primary": "#58A6FF",
-          "ink": "#E6EDF3",
-          "accent": "#1A2E47"
-        }
-      },
-      "path": "themes/github-clean/theme.json",
-      "sha256": "970eccda0205591cc50c906b5135c8a11aed868980e0e3a61e4d78dfabc98121"
-    },
-    {
       "id": "dracula",
       "name": "Dracula",
       "nameZh": "德古拉暗紫",
@@ -400,6 +403,181 @@
       },
       "path": "themes/dracula/theme.json",
       "sha256": "db9818bf676fd43319f028a6b8984af63e46607941d112b3988a9ff99fcae8a5"
+    },
+    {
+      "id": "monokai-pro",
+      "name": "Monokai Pro",
+      "nameZh": "Monokai 经典",
+      "version": "1.0.0",
+      "author": {
+        "name": "Herdr Pocket",
+        "url": "https://github.com/Crosery/herdr-pocket-themes"
+      },
+      "license": "MIT",
+      "description": "Warm charcoal Monokai Pro dark mode with vivid amber, coral, and mint syntax highlights, plus a crisp warm-paper light mode.",
+      "descriptionZh": "经典 Monokai Pro 暖炭黑配色搭配琥珀金、珊瑚红与薄荷绿高亮，同时提供通透暖纸浅色模式。",
+      "tags": [
+        "monokai",
+        "warm",
+        "classic",
+        "light",
+        "dark"
+      ],
+      "featured": false,
+      "defaultMode": "dark",
+      "modes": [
+        "light",
+        "dark"
+      ],
+      "preview": {
+        "light": {
+          "page": "#FAF9F7",
+          "surface": "#FFFFFF",
+          "primary": "#D44D70",
+          "ink": "#2D2A2E",
+          "accent": "#FDECEF"
+        },
+        "dark": {
+          "page": "#221F22",
+          "surface": "#2D2A2E",
+          "primary": "#FFD866",
+          "ink": "#FCFCFA",
+          "accent": "#433C29"
+        }
+      },
+      "path": "themes/monokai-pro/theme.json",
+      "sha256": "1d7da79ed46a967b84ac3d15a04cb55b5b81d856c2446e593b81213091e4d6da"
+    },
+    {
+      "id": "ayu",
+      "name": "Ayu",
+      "nameZh": "Ayu 暖阳星夜",
+      "version": "1.0.0",
+      "author": {
+        "name": "Herdr Pocket",
+        "url": "https://github.com/Crosery/herdr-pocket-themes"
+      },
+      "license": "MIT",
+      "description": "Clean Ayu Light daylight palette and Ayu Mirage twilight dark mode with signature warm tangerine accents.",
+      "descriptionZh": "清新明快的 Ayu Light 与柔和深蓝 Ayu Mirage 双模式，搭配标志性暖橘金高亮。",
+      "tags": [
+        "ayu",
+        "modern",
+        "warm",
+        "light",
+        "dark"
+      ],
+      "featured": false,
+      "defaultMode": "dark",
+      "modes": [
+        "light",
+        "dark"
+      ],
+      "preview": {
+        "light": {
+          "page": "#FAFAFA",
+          "surface": "#FFFFFF",
+          "primary": "#FF9940",
+          "ink": "#5C6166",
+          "accent": "#FFF3E6"
+        },
+        "dark": {
+          "page": "#1B202A",
+          "surface": "#242B38",
+          "primary": "#FFCC66",
+          "ink": "#CCCAC2",
+          "accent": "#3D3525"
+        }
+      },
+      "path": "themes/ayu/theme.json",
+      "sha256": "7e9e0cbd19bdf09d838f28f32ebe22968edf87358fad4cdc4f7ed57fa139bdff"
+    },
+    {
+      "id": "kanagawa",
+      "name": "Kanagawa",
+      "nameZh": "神奈川浪",
+      "version": "1.0.0",
+      "author": {
+        "name": "Herdr Pocket",
+        "url": "https://github.com/Crosery/herdr-pocket-themes"
+      },
+      "license": "MIT",
+      "description": "Inspired by Hokusai's Great Wave — Kanagawa Wave dark indigo ink and Kanagawa Lotus warm rice-paper light.",
+      "descriptionZh": "致敬浮世绘名作《神奈川冲浪里》：墨蓝沉稳的 Wave 深色与和纸暖白 Lotus 浅色双变体。",
+      "tags": [
+        "kanagawa",
+        "neovim",
+        "ink",
+        "light",
+        "dark"
+      ],
+      "featured": false,
+      "defaultMode": "dark",
+      "modes": [
+        "light",
+        "dark"
+      ],
+      "preview": {
+        "light": {
+          "page": "#F2ECBC",
+          "surface": "#FAF6DF",
+          "primary": "#4D699B",
+          "ink": "#43436C",
+          "accent": "#E4E8F2"
+        },
+        "dark": {
+          "page": "#181820",
+          "surface": "#1F1F28",
+          "primary": "#7E9CD8",
+          "ink": "#DCD7BA",
+          "accent": "#2A3245"
+        }
+      },
+      "path": "themes/kanagawa/theme.json",
+      "sha256": "0b5a99c668c9a32579775f8bf8dbf45f3b483f2314a06a214dba73cff35d17d7"
+    },
+    {
+      "id": "rose-pine",
+      "name": "Rosé Pine",
+      "nameZh": "松雾玫瑰",
+      "version": "1.0.0",
+      "author": {
+        "name": "Herdr Pocket",
+        "url": "https://github.com/Crosery/herdr-pocket-themes"
+      },
+      "license": "MIT",
+      "description": "All natural pine, faux fur and a bit of soho vibes — Dawn (light) and Main (dark).",
+      "descriptionZh": "松木、柔雾与暖金诗意调色，提供 Dawn 浅色与 Main 深色双版本。",
+      "tags": [
+        "rose-pine",
+        "warm",
+        "cozy",
+        "classic"
+      ],
+      "featured": false,
+      "defaultMode": "dark",
+      "modes": [
+        "light",
+        "dark"
+      ],
+      "preview": {
+        "light": {
+          "page": "#FAF4ED",
+          "surface": "#FFFAF3",
+          "primary": "#D7827E",
+          "ink": "#575279",
+          "accent": "#FBE8E6"
+        },
+        "dark": {
+          "page": "#191724",
+          "surface": "#1F1D2E",
+          "primary": "#EBBCBA",
+          "ink": "#E0DEF4",
+          "accent": "#3E2C36"
+        }
+      },
+      "path": "themes/rose-pine/theme.json",
+      "sha256": "feaefd2d46baa4c023b70cb65c00419689e6da4da1c34b043a4639e08bd8fd79"
     },
     {
       "id": "solarized",

@@ -3,15 +3,16 @@
   "id": "minimal-white",
   "name": "Minimal White",
   "nameZh": "极简纯白",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": {
     "name": "Herdr Pocket",
     "url": "https://github.com/Crosery/herdr-pocket-themes"
   },
   "license": "MIT",
-  "description": "Crisp paper-white minimalism with neutral grays and restrained cobalt accents, plus a matching carbon dark mode.",
-  "descriptionZh": "干净克制的极简纯白配色，纯白纸面搭配中性冷灰与蓝灰点缀，长时间编码零干扰。",
+  "description": "Default pure-white minimalism with crisp neutral surfaces and restrained cobalt accents, paired with a carbon dark mode.",
+  "descriptionZh": "默认极简纯白主题：纯白画布搭配克制中性灰与蓝灰点缀，浅色纯净通透、深色沉稳耐看。",
   "tags": [
+    "default",
     "minimal",
     "white",
     "clean",
@@ -25,10 +26,10 @@
   ],
   "preview": {
     "light": {
-      "page": "#F7F8FA",
+      "page": "#FFFFFF",
       "surface": "#FFFFFF",
       "primary": "#18181B",
-      "ink": "#18181B",
+      "ink": "#111827",
       "accent": "#EFF6FF"
     },
     "dark": {
@@ -42,18 +43,18 @@
   "variants": {
     "light": {
       "tokens": {
-        "page": "#F7F8FA",
+        "page": "#FFFFFF",
         "page-top": "#FFFFFF",
-        "page-bottom": "#F5F6F8",
+        "page-bottom": "#FFFFFF",
         "surface": "#FFFFFF",
-        "surface-2": "#F8F9FB",
-        "surface-3": "#F1F3F6",
-        "glass": "rgba(255, 255, 255, 0.82)",
-        "glass-strong": "rgba(255, 255, 255, 0.94)",
+        "surface-2": "#F8F9FA",
+        "surface-3": "#F1F3F5",
+        "glass": "rgba(255, 255, 255, 0.86)",
+        "glass-strong": "rgba(255, 255, 255, 0.96)",
         "divider": "#E5E7EB",
-        "line-soft": "rgba(24, 24, 27, 0.08)",
+        "line-soft": "rgba(15, 23, 42, 0.08)",
         "line-pink": "rgba(37, 99, 235, 0.24)",
-        "ink": "#18181B",
+        "ink": "#111827",
         "muted": "#52525B",
         "faint": "#71717A",
         "primary": "#18181B",
@@ -78,7 +79,7 @@
         "tp-term-fg": "#18181B",
         "tp-term-scroll": "rgba(24, 24, 27, 0.16)",
         "tp-term-scroll-hover": "rgba(24, 24, 27, 0.3)",
-        "tp-term-drop-bg": "rgba(247, 248, 250, 0.9)",
+        "tp-term-drop-bg": "rgba(255, 255, 255, 0.92)",
         "tp-term-drop-fg": "#18181B",
         "syn-comment": "#71717A",
         "syn-keyword": "#1D4ED8",
@@ -92,12 +93,12 @@
         "syn-attr": "#4338CA",
         "syn-var": "#9A4D00",
         "syn-punct": "#52525B",
-        "shadow-sm": "0 2px 6px rgba(24, 24, 27, 0.05), 0 8px 20px -10px rgba(24, 24, 27, 0.1)",
-        "shadow": "0 2px 8px rgba(24, 24, 27, 0.05), 0 18px 40px -16px rgba(24, 24, 27, 0.12)",
-        "shadow-lg": "0 8px 30px rgba(24, 24, 27, 0.08), 0 32px 64px -24px rgba(24, 24, 27, 0.16)",
-        "btn-glow": "0 8px 20px -10px rgba(24, 24, 27, 0.35)",
-        "ring-focus": "0 0 0 3px rgba(24, 24, 27, 0.28)",
-        "aura": "linear-gradient(180deg, #FFFFFF 0%, #F7F8FA 100%)"
+        "shadow-sm": "0 1px 3px rgba(15, 23, 42, 0.05), 0 6px 16px -8px rgba(15, 23, 42, 0.08)",
+        "shadow": "0 2px 8px rgba(15, 23, 42, 0.05), 0 16px 36px -14px rgba(15, 23, 42, 0.11)",
+        "shadow-lg": "0 8px 28px rgba(15, 23, 42, 0.08), 0 28px 60px -22px rgba(15, 23, 42, 0.16)",
+        "btn-glow": "0 8px 20px -10px rgba(24, 24, 27, 0.32)",
+        "ring-focus": "0 0 0 3px rgba(37, 99, 235, 0.24)",
+        "aura": "none"
       },
       "terminal": {
         "background": "#FFFFFF",
@@ -179,8 +180,8 @@
         "shadow": "0 4px 14px rgba(0, 0, 0, 0.28), 0 22px 44px -18px rgba(0, 0, 0, 0.62)",
         "shadow-lg": "0 12px 36px rgba(0, 0, 0, 0.45), 0 36px 72px -24px rgba(0, 0, 0, 0.75)",
         "btn-glow": "0 10px 26px -10px rgba(228, 228, 231, 0.42)",
-        "ring-focus": "0 0 0 3px rgba(228, 228, 231, 0.28)",
-        "aura": "linear-gradient(180deg, #111216 0%, #0E0F12 100%)"
+        "ring-focus": "0 0 0 3px rgba(147, 197, 253, 0.28)",
+        "aura": "none"
       },
       "terminal": {
         "background": "#0B0C0F",

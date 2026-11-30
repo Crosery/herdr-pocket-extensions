@@ -9,21 +9,25 @@ const THEMES_DIR = join(ROOT, "themes");
 const REGISTRY_PATH = join(ROOT, "registry.json");
 
 const FEATURED_ORDER = [
-  "blush-pink",
   "minimal-white",
   "obsidian-slate",
+  "blush-pink",
+  "github-clean",
   "catppuccin",
   "tokyo-night",
+  "one-dark",
   "nord",
-  "rose-pine",
-  "github-clean",
   "dracula",
+  "monokai-pro",
+  "ayu",
+  "kanagawa",
+  "rose-pine",
   "solarized",
   "gruvbox",
   "everforest",
 ];
 
-const FEATURED_SET = new Set(["blush-pink", "minimal-white", "obsidian-slate", "catppuccin", "tokyo-night", "nord"]);
+const FEATURED_SET = new Set(["minimal-white", "obsidian-slate", "blush-pink", "github-clean", "catppuccin", "tokyo-night", "one-dark", "nord"]);
 
 const dirs = readdirSync(THEMES_DIR, { withFileTypes: true })
   .filter((d) => d.isDirectory() && !d.name.startsWith("."))

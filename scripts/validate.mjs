@@ -30,7 +30,6 @@ const REQUIRED_TOKENS = [
 
 const OPTIONAL_TOKENS = [
   "r-xs", "r-sm", "r-md", "r-card", "r-xl",
-  "font-body", "font-cute", "font-mono",
 ];
 
 const ALLOWED_TOKENS = new Set([...REQUIRED_TOKENS, ...OPTIONAL_TOKENS]);

@@ -18,15 +18,19 @@ https://raw.githubusercontent.com/Crosery/herdr-pocket-themes/main/registry.json
 
 | ID | Name | Modes | Style |
 | --- | --- | --- | --- |
-| `blush-pink` | Blush Pink (樱粉默认) | Light / Dark | Default warm blush aesthetic |
-| `minimal-white` | Minimal White (极简纯白) | Light / Dark | Crisp paper-white & neutral gray minimalism |
+| `minimal-white` | Minimal White (极简纯白) | Light / Dark | Default crisp pure-white & carbon dark minimalism |
 | `obsidian-slate` | Obsidian Slate (静谧暗灰) | Light / Dark | Neutral graphite dark & soft stone light |
+| `blush-pink` | Blush Pink (樱粉经典) | Light / Dark | Classic warm blush pink & lavender palette |
+| `github-clean` | GitHub Clean | Light / Dark | Crisp GitHub Primer neutrality |
 | `catppuccin` | Catppuccin | Light (Latte) / Dark (Mocha) | Soothing pastel palette |
 | `tokyo-night` | Tokyo Night | Light (Day) / Dark (Night) | Deep indigo neon clarity |
+| `one-dark` | One Dark Pro | Light (One Light) / Dark | Classic Atom / VS Code balanced syntax palette |
 | `nord` | Nord | Light (Snow Storm) / Dark (Polar Night) | Arctic blue-gray calm |
-| `rose-pine` | Rosé Pine | Light (Dawn) / Dark (Main) | Soft pine, rose, and gold |
-| `github-clean` | GitHub Clean | Light / Dark | Crisp GitHub Primer neutrality |
 | `dracula` | Dracula | Light (Alucard) / Dark | High-contrast violet dark |
+| `monokai-pro` | Monokai Pro | Light / Dark | Warm charcoal with vivid amber, coral & mint |
+| `ayu` | Ayu | Light / Dark (Mirage) | Clean daylight & twilight dark with warm tangerine |
+| `kanagawa` | Kanagawa (神奈川浪) | Light (Lotus) / Dark (Wave) | Indigo ink & warm rice-paper ukiyo-e tones |
+| `rose-pine` | Rosé Pine | Light (Dawn) / Dark (Main) | Soft pine, rose, and gold |
 | `solarized` | Solarized | Light / Dark | Classic precision low-glare tones |
 | `gruvbox` | Gruvbox | Light / Dark | Retro warm groove earth tones |
 | `everforest` | Everforest | Light / Dark | Comfortable forest green palette |

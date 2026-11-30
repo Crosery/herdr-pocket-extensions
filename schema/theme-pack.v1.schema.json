@@ -249,10 +249,7 @@
             "r-sm": { "$ref": "#/$defs/cssValue" },
             "r-md": { "$ref": "#/$defs/cssValue" },
             "r-card": { "$ref": "#/$defs/cssValue" },
-            "r-xl": { "$ref": "#/$defs/cssValue" },
-            "font-body": { "$ref": "#/$defs/cssValue" },
-            "font-cute": { "$ref": "#/$defs/cssValue" },
-            "font-mono": { "$ref": "#/$defs/cssValue" }
+            "r-xl": { "$ref": "#/$defs/cssValue" }
           }
         },
         "terminal": { "$ref": "#/$defs/terminalPalette" }

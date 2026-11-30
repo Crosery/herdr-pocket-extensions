@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "id": "blush-pink",
   "name": "Blush Pink",
-  "nameZh": "樱粉默认",
-  "version": "1.0.0",
+  "nameZh": "樱粉经典",
+  "version": "1.0.1",
   "author": {
     "name": "Herdr Pocket",
     "url": "https://github.com/Crosery/herdr-pocket-themes"
   },
   "license": "MIT",
-  "description": "Herdr Pocket's signature warm blush pink & lavender light and dark theme.",
-  "descriptionZh": "Herdr Pocket 原生樱粉与浅紫设计语言，柔和通透、辨识度高。",
+  "description": "Herdr Pocket's classic warm blush pink & lavender light and dark theme.",
+  "descriptionZh": "Herdr Pocket 经典樱粉与浅紫设计语言，柔和通透、辨识度高。",
   "tags": [
-    "default",
+    "classic",
     "pink",
     "warm",
     "light",
