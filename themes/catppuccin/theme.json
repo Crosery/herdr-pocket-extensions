@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "id": "catppuccin",
   "name": "Catppuccin",
-  "nameZh": "Catppuccin 柔彩",
-  "version": "1.0.0",
+  "nameZh": "Catppuccin 小猫柔彩",
+  "version": "1.0.1",
   "author": {
     "name": "Herdr Pocket",
     "url": "https://github.com/Crosery/herdr-pocket-themes"
   },
   "license": "MIT",
   "description": "Soothing pastel theme pairing Catppuccin Latte (light) with Catppuccin Mocha (dark).",
-  "descriptionZh": "经典 Catppuccin 配色，浅色为 Latte、深色为 Mocha，温和护眼且语法区分清晰。",
+  "descriptionZh": "经典小猫 Catppuccin 配色，浅色为 Latte、深色为 Mocha，温和护眼且语法区分清晰。",
   "tags": [
     "catppuccin",
     "pastel",
