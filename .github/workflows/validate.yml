@@ -1,4 +1,4 @@
-name: Validate Theme Store
+name: Validate Extensions Marketplace
 
 on:
   push:
@@ -13,5 +13,5 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - name: Validate all theme packs and registry.json
+      - name: Validate all theme packs, plugin packs, extensions.json and registry.json
         run: npm run validate

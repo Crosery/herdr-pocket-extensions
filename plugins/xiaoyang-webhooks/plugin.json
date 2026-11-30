@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "kind": "plugin",
+  "id": "xiaoyang-webhooks",
+  "name": "Custom Webhooks",
+  "nameZh": "自定义 Webhook 集成",
+  "version": "1.0.0",
+  "author": {
+    "name": "Herdr Pocket",
+    "url": "https://github.com/Crosery/herdr-pocket-extensions"
+  },
+  "license": "MIT",
+  "category": "capability",
+  "icon": "webhook",
+  "description": "Expose custom HTTP/HTTPS webhooks as callable tools for external notifications, CI triggers, and ops bots.",
+  "descriptionZh": "将外部 HTTP/HTTPS Webhook 注册为可调用工具，联动通知机器人或自动化流水线。",
+  "tags": [
+    "webhook",
+    "notify",
+    "automation",
+    "optional"
+  ],
+  "platforms": [
+    "desktop",
+    "h5",
+    "mobile"
+  ],
+  "optional": true,
+  "requiresRelay": true,
+  "capability": {
+    "assistantPluginId": "webhooks",
+    "tools": [
+      "webhook_*"
+    ]
+  }
+}

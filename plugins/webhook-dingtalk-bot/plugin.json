@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "kind": "plugin",
+  "id": "webhook-dingtalk-bot",
+  "name": "DingTalk Bot Webhook Pack",
+  "nameZh": "钉钉群机器人通知模板",
+  "version": "1.0.0",
+  "author": {
+    "name": "Herdr Pocket",
+    "url": "https://github.com/Crosery/herdr-pocket-extensions"
+  },
+  "license": "MIT",
+  "category": "webhook",
+  "icon": "bell",
+  "description": "One-click preset template for DingTalk group webhook alerts on long-running Agent tasks.",
+  "descriptionZh": "一键预设钉钉群自定义机器人 Webhook，实时同步长任务进展与异常告警。",
+  "tags": [
+    "dingtalk",
+    "webhook",
+    "notify"
+  ],
+  "platforms": [
+    "desktop",
+    "h5",
+    "mobile"
+  ],
+  "optional": true,
+  "requiresRelay": true,
+  "webhookPreset": {
+    "defaultName": "钉钉群通知",
+    "description": "向钉钉群机器人推送 Agent 进度与等待确认提醒",
+    "urlPlaceholder": "https://oapi.dingtalk.com/robot/send?access_token=your-token",
+    "secretHeaderPlaceholder": "可选：安全校验头"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "kind": "plugin",
+  "id": "xiaoyang-uniflo",
+  "name": "Uniflo History & Usage",
+  "nameZh": "Uniflo 会话检索与用量",
+  "version": "1.0.0",
+  "author": {
+    "name": "Herdr Pocket",
+    "url": "https://github.com/Crosery/herdr-pocket-extensions"
+  },
+  "license": "MIT",
+  "category": "capability",
+  "icon": "database",
+  "description": "Cross-session full-text search, conversation history inspection, and token/cost statistics via Uniflo.",
+  "descriptionZh": "通过 Uniflo 查询历史会话、全文检索上下文与统计 Token 消耗（5 个工具）。",
+  "tags": [
+    "uniflo",
+    "history",
+    "search",
+    "usage"
+  ],
+  "platforms": [
+    "desktop",
+    "h5",
+    "mobile"
+  ],
+  "optional": true,
+  "requiresRelay": true,
+  "capability": {
+    "assistantPluginId": "uniflo",
+    "tools": [
+      "search_sessions",
+      "usage"
+    ]
+  }
+}

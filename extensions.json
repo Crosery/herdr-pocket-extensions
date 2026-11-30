@@ -1,0 +1,1737 @@
+{
+  "schemaVersion": 1,
+  "store": {
+    "id": "herdr-pocket-official",
+    "name": "Herdr Pocket Extensions",
+    "nameZh": "Herdr Pocket 官方扩展市场",
+    "description": "Official themes and optional plugins marketplace for Herdr Pocket (Desktop, H5, HarmonyOS, Android & iOS).",
+    "descriptionZh": "Herdr Pocket 官方扩展市场：统一提供主流双模式主题包与按需安装的功能插件。",
+    "homepage": "https://github.com/Crosery/herdr-pocket-extensions"
+  },
+  "updatedAt": "2026-11-30T00:00:00Z",
+  "themes": [
+    {
+      "id": "minimal-white",
+      "name": "Minimal White",
+      "nameZh": "极简纯白",
+      "version": "1.1.0",
+      "author": {
+        "name": "Herdr Pocket",
+        "url": "https://github.com/Crosery/herdr-pocket-themes"
+      },
+      "license": "MIT",
+      "description": "Default pure-white minimalism with crisp neutral surfaces and restrained cobalt accents, paired with a carbon dark mode.",
+      "descriptionZh": "默认极简纯白主题：纯白画布搭配克制中性灰与蓝灰点缀，浅色纯净通透、深色沉稳耐看。",
+      "tags": [
+        "default",
+        "minimal",
+        "white",
+        "clean",
+        "light",
+        "dark"
+      ],
+      "featured": true,
+      "defaultMode": "light",
+      "modes": [
+        "light",
+        "dark"
+      ],
+      "preview": {
+        "light": {
+          "page": "#FFFFFF",
+          "surface": "#FFFFFF",
+          "primary": "#18181B",
+          "ink": "#111827",
+          "accent": "#EFF6FF"
+        },
+        "dark": {
+          "page": "#0E0F12",
+          "surface": "#16171C",
+          "primary": "#E4E4E7",
+          "ink": "#F4F4F5",
+          "accent": "#1E293B"
+        }
+      },
+      "path": "themes/minimal-white/theme.json",
+      "sha256": "adf25633409e82d54db45b07f1d0d37fbcd25be306078386f2e19095ca66a996"
+    },
+    {
+      "id": "obsidian-slate",
+      "name": "Obsidian Slate",
+      "nameZh": "静谧暗灰",
+      "version": "1.0.0",
+      "author": {
+        "name": "Herdr Pocket",
+        "url": "https://github.com/Crosery/herdr-pocket-themes"
+      },
+      "license": "MIT",
+      "description": "Neutral Linear-inspired graphite dark mode with high-clarity indigo accents and a soft stone light mode.",
+      "descriptionZh": "中性无色偏石墨深色（Linear / Raycast 质感），搭配素雅雾灰浅色模式。",
+      "tags": [
+        "dark",
+        "minimal",
+        "slate",
+        "neutral"
+      ],
+      "featured": true,
+      "defaultMode": "dark",
+      "modes": [
+        "light",
+        "dark"
+      ],
+      "preview": {
+        "light": {
+          "page": "#F3F4F6",
+          "surface": "#FFFFFF",
+          "primary": "#4F46E5",
+          "ink": "#0F172A",
+          "accent": "#EEF2FF"
+        },
+        "dark": {
+          "page": "#121318",
+          "surface": "#1A1C24",
+          "primary": "#818CF8",
+          "ink": "#F1F5F9",
+          "accent": "#25294A"
+        }
+      },
+      "path": "themes/obsidian-slate/theme.json",
+      "sha256": "78c39ee464a51b301276ddce7db0ecc7a23ea3d5e29c24f405048e36a8b4ff0c"
+    },
+    {
+      "id": "blush-pink",
+      "name": "Blush Pink",
+      "nameZh": "樱粉经典",
+      "version": "1.0.1",
+      "author": {
+        "name": "Herdr Pocket",
+        "url": "https://github.com/Crosery/herdr-pocket-themes"
+      },
+      "license": "MIT",
+      "description": "Herdr Pocket's classic warm blush pink & lavender light and dark theme.",
+      "descriptionZh": "Herdr Pocket 经典樱粉与浅紫设计语言，柔和通透、辨识度高。",
+      "tags": [
+        "classic",
+        "pink",
+        "warm",
+        "light",
+        "dark"
+      ],
+      "featured": true,
+      "defaultMode": "light",
+      "modes": [
+        "light",
+        "dark"
+      ],
+      "preview": {
+        "light": {
+          "page": "#FBF4FC",
+          "surface": "#FFFFFF",
+          "primary": "#FF8FB3",
+          "ink": "#4A3B5C",
+          "accent": "#FFE3EC"
+        },
+        "dark": {
+          "page": "#1E1A26",
+          "surface": "#27212F",
+          "primary": "#FF7EA8",
+          "ink": "#F3EDF7",
+          "accent": "#4A2B3A"
+        }
+      },
+      "path": "themes/blush-pink/theme.json",
+      "sha256": "305bc71683a109e8e428b9098f40ceda685dba65acf2ab80e24597b80e907b75"
+    },
+    {
+      "id": "github-clean",
+      "name": "GitHub Clean",
+      "nameZh": "GitHub 工程风",
+      "version": "1.0.0",
+      "author": {
+        "name": "Herdr Pocket",
+        "url": "https://github.com/Crosery/herdr-pocket-themes"
+      },
+      "license": "MIT",
+      "description": "GitHub Primer-inspired light and dark themes built for code reviews and long terminal sessions.",
+      "descriptionZh": "GitHub Primer 风格高清晰度配色，适合代码审阅与多终端长时间协作。",
+      "tags": [
+        "github",
+        "clean",
+        "minimal",
+        "classic"
+      ],
+      "featured": true,
+      "defaultMode": "light",
+      "modes": [
+        "light",
+        "dark"
+      ],
+      "preview": {
+        "light": {
+          "page": "#F6F8FA",
+          "surface": "#FFFFFF",
+          "primary": "#0969DA",
+          "ink": "#1F2328",
+          "accent": "#DDF4FF"
+        },
+        "dark": {
+          "page": "#0D1117",
+          "surface": "#161B22",
+          "primary": "#58A6FF",
+          "ink": "#E6EDF3",
+          "accent": "#1A2E47"
+        }
+      },
+      "path": "themes/github-clean/theme.json",
+      "sha256": "970eccda0205591cc50c906b5135c8a11aed868980e0e3a61e4d78dfabc98121"
+    },
+    {
+      "id": "catppuccin",
+      "name": "Catppuccin",
+      "nameZh": "Catppuccin 小猫柔彩",
+      "version": "1.0.1",
+      "author": {
+        "name": "Herdr Pocket",
+        "url": "https://github.com/Crosery/herdr-pocket-themes"
+      },
+      "license": "MIT",
+      "description": "Soothing pastel theme pairing Catppuccin Latte (light) with Catppuccin Mocha (dark).",
+      "descriptionZh": "经典小猫 Catppuccin 配色，浅色为 Latte、深色为 Mocha，温和护眼且语法区分清晰。",
+      "tags": [
+        "catppuccin",
+        "pastel",
+        "classic",
+        "light",
+        "dark"
+      ],
+      "featured": true,
+      "defaultMode": "dark",
+      "modes": [
+        "light",
+        "dark"
+      ],
+      "preview": {
+        "light": {
+          "page": "#EFF1F5",
+          "surface": "#FFFFFF",
+          "primary": "#8839EF",
+          "ink": "#4C4F69",
+          "accent": "#EFE6FD"
+        },
+        "dark": {
+          "page": "#181825",
+          "surface": "#1E1E2E",
+          "primary": "#CBA6F7",
+          "ink": "#CDD6F4",
+          "accent": "#332948"
+        }
+      },
+      "path": "themes/catppuccin/theme.json",
+      "sha256": "bc84c943bd66cb8d657c6ea4bf67bbfd15af37ad0f928d2a6f62ffb5b9db6da3"
+    },
+    {
+      "id": "gruvbox",
+      "name": "Gruvbox",
+      "nameZh": "Gruvbox 复古暖调",
+      "version": "1.0.0",
+      "author": {
+        "name": "Herdr Pocket",
+        "url": "https://github.com/Crosery/herdr-pocket-themes"
+      },
+      "license": "MIT",
+      "description": "Retro groove warm earth-tone theme with Soft Light and Dark variants.",
+      "descriptionZh": "复古暖调大地色系 Gruvbox，浅色温润纸感、深色沉稳护眼。",
+      "tags": [
+        "gruvbox",
+        "warm",
+        "retro",
+        "classic"
+      ],
+      "featured": true,
+      "defaultMode": "dark",
+      "modes": [
+        "light",
+        "dark"
+      ],
+      "preview": {
+        "light": {
+          "page": "#F2E5BC",
+          "surface": "#FBF1C7",
+          "primary": "#AF3A03",
+          "ink": "#3C3836",
+          "accent": "#F6DFC9"
+        },
+        "dark": {
+          "page": "#1D2021",
+          "surface": "#282828",
+          "primary": "#FABD2F",
+          "ink": "#EBDBB2",
+          "accent": "#44371B"
+        }
+      },
+      "path": "themes/gruvbox/theme.json",
+      "sha256": "2636141653fe63587e4553dfe27cae30167af2db17b2da105e8480ed9b60af66"
+    },
+    {
+      "id": "tokyo-night",
+      "name": "Tokyo Night",
+      "nameZh": "东京夜色",
+      "version": "1.0.0",
+      "author": {
+        "name": "Herdr Pocket",
+        "url": "https://github.com/Crosery/herdr-pocket-themes"
+      },
+      "license": "MIT",
+      "description": "Clean indigo night aesthetic pairing Tokyo Night Day (light) and Tokyo Night (dark).",
+      "descriptionZh": "高人气 Tokyo Night 开发者配色，深靛蓝夜色搭配清透日间浅色变体。",
+      "tags": [
+        "tokyo-night",
+        "blue",
+        "indigo",
+        "classic",
+        "dark"
+      ],
+      "featured": true,
+      "defaultMode": "dark",
+      "modes": [
+        "light",
+        "dark"
+      ],
+      "preview": {
+        "light": {
+          "page": "#E9EBF2",
+          "surface": "#FAFBFD",
+          "primary": "#2E7DE9",
+          "ink": "#3760BF",
+          "accent": "#E1EEFE"
+        },
+        "dark": {
+          "page": "#16161E",
+          "surface": "#1A1B26",
+          "primary": "#7AA2F7",
+          "ink": "#C0CAF5",
+          "accent": "#222E4D"
+        }
+      },
+      "path": "themes/tokyo-night/theme.json",
+      "sha256": "1ca5bd2bb5ce86ca7b55b01020afb194e1ced66d3b64726ad7e7af55d93e4c19"
+    },
+    {
+      "id": "one-dark",
+      "name": "One Dark Pro",
+      "nameZh": "One Dark 经典",
+      "version": "1.0.0",
+      "author": {
+        "name": "Herdr Pocket",
+        "url": "https://github.com/Crosery/herdr-pocket-themes"
+      },
+      "license": "MIT",
+      "description": "Classic Atom / VS Code One Dark Pro & One Light palette with crisp balanced syntax hues.",
+      "descriptionZh": "经典的 Atom / VS Code One Dark Pro 与 One Light 双模式配色，语法层次清晰、耐看顺眼。",
+      "tags": [
+        "one-dark",
+        "atom",
+        "vscode",
+        "classic",
+        "light",
+        "dark"
+      ],
+      "featured": true,
+      "defaultMode": "dark",
+      "modes": [
+        "light",
+        "dark"
+      ],
+      "preview": {
+        "light": {
+          "page": "#FAFAFA",
+          "surface": "#FFFFFF",
+          "primary": "#4078F2",
+          "ink": "#383A42",
+          "accent": "#E8F0FE"
+        },
+        "dark": {
+          "page": "#21252B",
+          "surface": "#282C34",
+          "primary": "#61AFEF",
+          "ink": "#ABB2BF",
+          "accent": "#2C384B"
+        }
+      },
+      "path": "themes/one-dark/theme.json",
+      "sha256": "ec1235241dcd7db8d826d6b7161fd81d28627e15fda1fc1d3adfb8130befbf4a"
+    },
+    {
+      "id": "nord",
+      "name": "Nord",
+      "nameZh": "北欧极光",
+      "version": "1.0.0",
+      "author": {
+        "name": "Herdr Pocket",
+        "url": "https://github.com/Crosery/herdr-pocket-themes"
+      },
+      "license": "MIT",
+      "description": "Arctic bluish-gray calm pairing Snow Storm (light) with Polar Night (dark).",
+      "descriptionZh": "经典 Nord 北欧极地冷蓝灰配色，柔和克制、低视觉疲劳。",
+      "tags": [
+        "nord",
+        "arctic",
+        "calm",
+        "classic"
+      ],
+      "featured": true,
+      "defaultMode": "dark",
+      "modes": [
+        "light",
+        "dark"
+      ],
+      "preview": {
+        "light": {
+          "page": "#ECEFF4",
+          "surface": "#FAFBFD",
+          "primary": "#5E81AC",
+          "ink": "#2E3440",
+          "accent": "#E3ECF5"
+        },
+        "dark": {
+          "page": "#242933",
+          "surface": "#2E3440",
+          "primary": "#88C0D0",
+          "ink": "#ECEFF4",
+          "accent": "#293C46"
+        }
+      },
+      "path": "themes/nord/theme.json",
+      "sha256": "89fff173a59f446435239031fc5cba59956283ece9fa7fd76c837a75c2f9f2eb"
+    },
+    {
+      "id": "dracula",
+      "name": "Dracula",
+      "nameZh": "德古拉暗紫",
+      "version": "1.0.0",
+      "author": {
+        "name": "Herdr Pocket",
+        "url": "https://github.com/Crosery/herdr-pocket-themes"
+      },
+      "license": "MIT",
+      "description": "Iconic high-contrast Dracula dark theme paired with a crisp Alucard light theme.",
+      "descriptionZh": "经典高辨识度 Dracula 暗紫主题，配以清爽 Alucard 浅色变体。",
+      "tags": [
+        "dracula",
+        "purple",
+        "vibrant",
+        "classic"
+      ],
+      "featured": true,
+      "defaultMode": "dark",
+      "modes": [
+        "light",
+        "dark"
+      ],
+      "preview": {
+        "light": {
+          "page": "#F6F5F0",
+          "surface": "#FFFDF9",
+          "primary": "#644AC9",
+          "ink": "#1F1F1F",
+          "accent": "#EDE8FC"
+        },
+        "dark": {
+          "page": "#21222C",
+          "surface": "#282A36",
+          "primary": "#BD93F9",
+          "ink": "#F8F8F2",
+          "accent": "#382D54"
+        }
+      },
+      "path": "themes/dracula/theme.json",
+      "sha256": "db9818bf676fd43319f028a6b8984af63e46607941d112b3988a9ff99fcae8a5"
+    },
+    {
+      "id": "rose-pine",
+      "name": "Rosé Pine",
+      "nameZh": "松雾玫瑰",
+      "version": "1.0.0",
+      "author": {
+        "name": "Herdr Pocket",
+        "url": "https://github.com/Crosery/herdr-pocket-themes"
+      },
+      "license": "MIT",
+      "description": "All natural pine, faux fur and a bit of soho vibes — Dawn (light) and Main (dark).",
+      "descriptionZh": "松木、柔雾与暖金诗意调色，提供 Dawn 浅色与 Main 深色双版本。",
+      "tags": [
+        "rose-pine",
+        "warm",
+        "cozy",
+        "classic"
+      ],
+      "featured": true,
+      "defaultMode": "dark",
+      "modes": [
+        "light",
+        "dark"
+      ],
+      "preview": {
+        "light": {
+          "page": "#FAF4ED",
+          "surface": "#FFFAF3",
+          "primary": "#D7827E",
+          "ink": "#575279",
+          "accent": "#FBE8E6"
+        },
+        "dark": {
+          "page": "#191724",
+          "surface": "#1F1D2E",
+          "primary": "#EBBCBA",
+          "ink": "#E0DEF4",
+          "accent": "#3E2C36"
+        }
+      },
+      "path": "themes/rose-pine/theme.json",
+      "sha256": "feaefd2d46baa4c023b70cb65c00419689e6da4da1c34b043a4639e08bd8fd79"
+    },
+    {
+      "id": "solarized",
+      "name": "Solarized",
+      "nameZh": "Solarized 经典",
+      "version": "1.0.0",
+      "author": {
+        "name": "Herdr Pocket",
+        "url": "https://github.com/Crosery/herdr-pocket-themes"
+      },
+      "license": "MIT",
+      "description": "Precision low-glare Solarized Light and Solarized Dark palettes.",
+      "descriptionZh": "经典低眩光 Solarized 暖米浅色与深青深色配色，久看舒适不刺眼。",
+      "tags": [
+        "solarized",
+        "low-glare",
+        "classic"
+      ],
+      "featured": true,
+      "defaultMode": "light",
+      "modes": [
+        "light",
+        "dark"
+      ],
+      "preview": {
+        "light": {
+          "page": "#EEE8D5",
+          "surface": "#FDF6E3",
+          "primary": "#268BD2",
+          "ink": "#073642",
+          "accent": "#DCECF5"
+        },
+        "dark": {
+          "page": "#00212B",
+          "surface": "#002B36",
+          "primary": "#2AA198",
+          "ink": "#EEE8D5",
+          "accent": "#0C3E42"
+        }
+      },
+      "path": "themes/solarized/theme.json",
+      "sha256": "e62f65f0a28118d950879ecc8b186aa00af93e5ca3219b009470e3bdd3ae500f"
+    },
+    {
+      "id": "catppuccin-macchiato",
+      "name": "Catppuccin Macchiato",
+      "nameZh": "Catppuccin 小猫玛奇朵",
+      "version": "1.0.0",
+      "author": {
+        "name": "Herdr Pocket",
+        "url": "https://github.com/Crosery/herdr-pocket-themes"
+      },
+      "license": "MIT",
+      "description": "Medium-contrast Catppuccin flavor pairing Latte Sapphire (light) with Macchiato (dark).",
+      "descriptionZh": "小猫配色中对比度风味：浅色为 Latte 蓝宝调，深色为 Catppuccin Macchiato 柔蓝暮夜。",
+      "tags": [
+        "catppuccin",
+        "macchiato",
+        "pastel",
+        "cozy",
+        "light",
+        "dark"
+      ],
+      "featured": false,
+      "defaultMode": "dark",
+      "modes": [
+        "light",
+        "dark"
+      ],
+      "preview": {
+        "light": {
+          "page": "#EFF1F5",
+          "surface": "#FFFFFF",
+          "primary": "#1E66F5",
+          "ink": "#4C4F69",
+          "accent": "#E4EEFE"
+        },
+        "dark": {
+          "page": "#1E2030",
+          "surface": "#24273A",
+          "primary": "#8AADF4",
+          "ink": "#CAD3F5",
+          "accent": "#293550"
+        }
+      },
+      "path": "themes/catppuccin-macchiato/theme.json",
+      "sha256": "88d99943ef83154329b29a316f88bc5bc9dacd616759c6cb59e6ae455c556d2f"
+    },
+    {
+      "id": "monokai-pro",
+      "name": "Monokai Pro",
+      "nameZh": "Monokai 经典",
+      "version": "1.0.0",
+      "author": {
+        "name": "Herdr Pocket",
+        "url": "https://github.com/Crosery/herdr-pocket-themes"
+      },
+      "license": "MIT",
+      "description": "Warm charcoal Monokai Pro dark mode with vivid amber, coral, and mint syntax highlights, plus a crisp warm-paper light mode.",
+      "descriptionZh": "经典 Monokai Pro 暖炭黑配色搭配琥珀金、珊瑚红与薄荷绿高亮，同时提供通透暖纸浅色模式。",
+      "tags": [
+        "monokai",
+        "warm",
+        "classic",
+        "light",
+        "dark"
+      ],
+      "featured": false,
+      "defaultMode": "dark",
+      "modes": [
+        "light",
+        "dark"
+      ],
+      "preview": {
+        "light": {
+          "page": "#FAF9F7",
+          "surface": "#FFFFFF",
+          "primary": "#D44D70",
+          "ink": "#2D2A2E",
+          "accent": "#FDECEF"
+        },
+        "dark": {
+          "page": "#221F22",
+          "surface": "#2D2A2E",
+          "primary": "#FFD866",
+          "ink": "#FCFCFA",
+          "accent": "#433C29"
+        }
+      },
+      "path": "themes/monokai-pro/theme.json",
+      "sha256": "1d7da79ed46a967b84ac3d15a04cb55b5b81d856c2446e593b81213091e4d6da"
+    },
+    {
+      "id": "ayu",
+      "name": "Ayu",
+      "nameZh": "Ayu 暖阳星夜",
+      "version": "1.0.0",
+      "author": {
+        "name": "Herdr Pocket",
+        "url": "https://github.com/Crosery/herdr-pocket-themes"
+      },
+      "license": "MIT",
+      "description": "Clean Ayu Light daylight palette and Ayu Mirage twilight dark mode with signature warm tangerine accents.",
+      "descriptionZh": "清新明快的 Ayu Light 与柔和深蓝 Ayu Mirage 双模式，搭配标志性暖橘金高亮。",
+      "tags": [
+        "ayu",
+        "modern",
+        "warm",
+        "light",
+        "dark"
+      ],
+      "featured": false,
+      "defaultMode": "dark",
+      "modes": [
+        "light",
+        "dark"
+      ],
+      "preview": {
+        "light": {
+          "page": "#FAFAFA",
+          "surface": "#FFFFFF",
+          "primary": "#FF9940",
+          "ink": "#5C6166",
+          "accent": "#FFF3E6"
+        },
+        "dark": {
+          "page": "#1B202A",
+          "surface": "#242B38",
+          "primary": "#FFCC66",
+          "ink": "#CCCAC2",
+          "accent": "#3D3525"
+        }
+      },
+      "path": "themes/ayu/theme.json",
+      "sha256": "7e9e0cbd19bdf09d838f28f32ebe22968edf87358fad4cdc4f7ed57fa139bdff"
+    },
+    {
+      "id": "kanagawa",
+      "name": "Kanagawa",
+      "nameZh": "神奈川浪",
+      "version": "1.0.0",
+      "author": {
+        "name": "Herdr Pocket",
+        "url": "https://github.com/Crosery/herdr-pocket-themes"
+      },
+      "license": "MIT",
+      "description": "Inspired by Hokusai's Great Wave — Kanagawa Wave dark indigo ink and Kanagawa Lotus warm rice-paper light.",
+      "descriptionZh": "致敬浮世绘名作《神奈川冲浪里》：墨蓝沉稳的 Wave 深色与和纸暖白 Lotus 浅色双变体。",
+      "tags": [
+        "kanagawa",
+        "neovim",
+        "ink",
+        "light",
+        "dark"
+      ],
+      "featured": false,
+      "defaultMode": "dark",
+      "modes": [
+        "light",
+        "dark"
+      ],
+      "preview": {
+        "light": {
+          "page": "#F2ECBC",
+          "surface": "#FAF6DF",
+          "primary": "#4D699B",
+          "ink": "#43436C",
+          "accent": "#E4E8F2"
+        },
+        "dark": {
+          "page": "#181820",
+          "surface": "#1F1F28",
+          "primary": "#7E9CD8",
+          "ink": "#DCD7BA",
+          "accent": "#2A3245"
+        }
+      },
+      "path": "themes/kanagawa/theme.json",
+      "sha256": "0b5a99c668c9a32579775f8bf8dbf45f3b483f2314a06a214dba73cff35d17d7"
+    },
+    {
+      "id": "everforest",
+      "name": "Everforest",
+      "nameZh": "森屿护眼绿",
+      "version": "1.0.0",
+      "author": {
+        "name": "Herdr Pocket",
+        "url": "https://github.com/Crosery/herdr-pocket-themes"
+      },
+      "license": "MIT",
+      "description": "Comfortable, natural green-based light and dark palette designed to reduce eye strain.",
+      "descriptionZh": "柔和自然的森林绿系配色，低饱和暖底有效缓解长时间盯屏疲劳。",
+      "tags": [
+        "everforest",
+        "green",
+        "nature",
+        "eye-care"
+      ],
+      "featured": false,
+      "defaultMode": "dark",
+      "modes": [
+        "light",
+        "dark"
+      ],
+      "preview": {
+        "light": {
+          "page": "#F3EAD3",
+          "surface": "#FDF6E3",
+          "primary": "#5B8C45",
+          "ink": "#3C4841",
+          "accent": "#E4EFE0"
+        },
+        "dark": {
+          "page": "#232A2E",
+          "surface": "#2D353B",
+          "primary": "#A7C080",
+          "ink": "#D3C6AA",
+          "accent": "#354231"
+        }
+      },
+      "path": "themes/everforest/theme.json",
+      "sha256": "1177f29ddbd6564f64a3e59c96abfc8ca0a8e8abf9b1485c518bc4cb2347f712"
+    },
+    {
+      "id": "material-ocean",
+      "name": "Material Ocean",
+      "nameZh": "Material 海洋深蓝",
+      "version": "1.0.0",
+      "author": {
+        "name": "Herdr Pocket",
+        "url": "https://github.com/Crosery/herdr-pocket-themes"
+      },
+      "license": "MIT",
+      "description": "Material Theme Lighter paired with high-contrast Material Ocean deep sea dark.",
+      "descriptionZh": "经典 Material 配色：浅色清爽青蓝，深色为高对比度 Material Ocean 海洋深蓝。",
+      "tags": [
+        "material",
+        "ocean",
+        "blue",
+        "classic",
+        "light",
+        "dark"
+      ],
+      "featured": false,
+      "defaultMode": "dark",
+      "modes": [
+        "light",
+        "dark"
+      ],
+      "preview": {
+        "light": {
+          "page": "#FAFAFA",
+          "surface": "#FFFFFF",
+          "primary": "#00897B",
+          "ink": "#263238",
+          "accent": "#E0F2F1"
+        },
+        "dark": {
+          "page": "#0F111A",
+          "surface": "#161926",
+          "primary": "#82AAFF",
+          "ink": "#D6DEEB",
+          "accent": "#1E2B47"
+        }
+      },
+      "path": "themes/material-ocean/theme.json",
+      "sha256": "4992a19206e7d9558a8d20cc6bc712caaed91ab0602d68e76486b1b0c5707a65"
+    },
+    {
+      "id": "night-owl",
+      "name": "Night Owl",
+      "nameZh": "Night Owl 夜枭",
+      "version": "1.0.0",
+      "author": {
+        "name": "Herdr Pocket",
+        "url": "https://github.com/Crosery/herdr-pocket-themes"
+      },
+      "license": "MIT",
+      "description": "Fine-tuned for late-night readability: Light Owl crisp daylight and deep navy Night Owl dark.",
+      "descriptionZh": "专为夜间编码优化的经典 Night Owl / Light Owl 双模式配色，深海蓝底对比柔和护眼。",
+      "tags": [
+        "night-owl",
+        "navy",
+        "classic",
+        "accessible",
+        "light",
+        "dark"
+      ],
+      "featured": false,
+      "defaultMode": "dark",
+      "modes": [
+        "light",
+        "dark"
+      ],
+      "preview": {
+        "light": {
+          "page": "#FBFBFB",
+          "surface": "#FFFFFF",
+          "primary": "#4876D6",
+          "ink": "#28364A",
+          "accent": "#E7EFFC"
+        },
+        "dark": {
+          "page": "#011627",
+          "surface": "#0B253A",
+          "primary": "#82AAFF",
+          "ink": "#D6DEEB",
+          "accent": "#122E4D"
+        }
+      },
+      "path": "themes/night-owl/theme.json",
+      "sha256": "4cade62218e49e8c02cdd3c6af9aa16c783f3789d37be94b5b3de1a8b45c2aac"
+    },
+    {
+      "id": "palenight",
+      "name": "Palenight",
+      "nameZh": "Palenight 暮夜微紫",
+      "version": "1.0.0",
+      "author": {
+        "name": "Herdr Pocket",
+        "url": "https://github.com/Crosery/herdr-pocket-themes"
+      },
+      "license": "MIT",
+      "description": "Gentle indigo-slate Material Palenight dark paired with airy periwinkle daylight.",
+      "descriptionZh": "温和优雅的暮夜微紫 Palenight，低疲劳紫灰夜色与轻盈晴蓝浅色双模式。",
+      "tags": [
+        "palenight",
+        "purple",
+        "slate",
+        "material",
+        "light",
+        "dark"
+      ],
+      "featured": false,
+      "defaultMode": "dark",
+      "modes": [
+        "light",
+        "dark"
+      ],
+      "preview": {
+        "light": {
+          "page": "#F7F7FB",
+          "surface": "#FFFFFF",
+          "primary": "#635BFF",
+          "ink": "#2E3047",
+          "accent": "#ECEBFF"
+        },
+        "dark": {
+          "page": "#232635",
+          "surface": "#292D3E",
+          "primary": "#C792EA",
+          "ink": "#D6DCFA",
+          "accent": "#3B2E4E"
+        }
+      },
+      "path": "themes/palenight/theme.json",
+      "sha256": "2a1e245d6eba934903102e5029896e342090fb6bc6a16dc873afe6fde8ff081f"
+    },
+    {
+      "id": "vesper",
+      "name": "Vesper",
+      "nameZh": "Vesper 暮光琥珀",
+      "version": "1.0.0",
+      "author": {
+        "name": "Herdr Pocket",
+        "url": "https://github.com/Crosery/herdr-pocket-themes"
+      },
+      "license": "MIT",
+      "description": "Minimalist obsidian dark with warm peppermint & amber accents, plus crisp warm paper light.",
+      "descriptionZh": "极简纯黑底色点缀温暖琥珀与薄荷青，深色专注克制、浅色素雅纸白。",
+      "tags": [
+        "vesper",
+        "minimal",
+        "amber",
+        "black",
+        "light",
+        "dark"
+      ],
+      "featured": false,
+      "defaultMode": "dark",
+      "modes": [
+        "light",
+        "dark"
+      ],
+      "preview": {
+        "light": {
+          "page": "#FAF9F6",
+          "surface": "#FFFFFF",
+          "primary": "#B45309",
+          "ink": "#1C1917",
+          "accent": "#FEF3E2"
+        },
+        "dark": {
+          "page": "#101010",
+          "surface": "#161616",
+          "primary": "#FFC799",
+          "ink": "#F2F2F2",
+          "accent": "#30251C"
+        }
+      },
+      "path": "themes/vesper/theme.json",
+      "sha256": "9f59a3b6ac857763a03958cce8aa4bb7d91d5877387621f46676a1f2f8438017"
+    },
+    {
+      "id": "flexoki",
+      "name": "Flexoki",
+      "nameZh": "Flexoki 纸墨暖调",
+      "version": "1.0.0",
+      "author": {
+        "name": "Herdr Pocket",
+        "url": "https://github.com/Crosery/herdr-pocket-themes"
+      },
+      "license": "MIT",
+      "description": "Inky warm paper & deep carbon theme inspired by analog print and Obsidian Flexoki.",
+      "descriptionZh": "灵感源于纸墨印刷的 Flexoki 暖色系：浅色温润书纸、深色沉稳松烟墨。",
+      "tags": [
+        "flexoki",
+        "paper",
+        "warm",
+        "obsidian",
+        "light",
+        "dark"
+      ],
+      "featured": false,
+      "defaultMode": "light",
+      "modes": [
+        "light",
+        "dark"
+      ],
+      "preview": {
+        "light": {
+          "page": "#FFFCF0",
+          "surface": "#F9F7EE",
+          "primary": "#205EA6",
+          "ink": "#100F0F",
+          "accent": "#E4EDF6"
+        },
+        "dark": {
+          "page": "#100F0F",
+          "surface": "#1C1B1A",
+          "primary": "#4385BE",
+          "ink": "#CECDC3",
+          "accent": "#1A2B3B"
+        }
+      },
+      "path": "themes/flexoki/theme.json",
+      "sha256": "461f21114251c0860d1eff4ee7575c6fd1fd69eda11a085d8dbf60d076e62039"
+    },
+    {
+      "id": "poimandres",
+      "name": "Poimandres",
+      "nameZh": "Poimandres 极简薄荷",
+      "version": "1.0.0",
+      "author": {
+        "name": "Herdr Pocket",
+        "url": "https://github.com/Crosery/herdr-pocket-themes"
+      },
+      "license": "MIT",
+      "description": "Minimalist semantic dark theme with cool mint & ice blue highlights, paired with clean frost light.",
+      "descriptionZh": "以语义化留白闻名的 Poimandres，深色清冽薄荷与冰蓝点缀、浅色通透冷灰。",
+      "tags": [
+        "poimandres",
+        "mint",
+        "minimal",
+        "modern",
+        "light",
+        "dark"
+      ],
+      "featured": false,
+      "defaultMode": "dark",
+      "modes": [
+        "light",
+        "dark"
+      ],
+      "preview": {
+        "light": {
+          "page": "#F6F8FA",
+          "surface": "#FFFFFF",
+          "primary": "#0D9488",
+          "ink": "#1E2430",
+          "accent": "#E0F6F3"
+        },
+        "dark": {
+          "page": "#1B1E28",
+          "surface": "#232734",
+          "primary": "#5DE4C7",
+          "ink": "#E4F0FB",
+          "accent": "#1E3838"
+        }
+      },
+      "path": "themes/poimandres/theme.json",
+      "sha256": "0495b99cea818d02bde0c7f70f055733167fa774fa6665559ae66df22a8ae67b"
+    },
+    {
+      "id": "horizon",
+      "name": "Horizon",
+      "nameZh": "Horizon 落日地平线",
+      "version": "1.0.0",
+      "author": {
+        "name": "Herdr Pocket",
+        "url": "https://github.com/Crosery/herdr-pocket-themes"
+      },
+      "license": "MIT",
+      "description": "Warm sunset coral & peach accents across Horizon Bright (light) and Horizon Dark.",
+      "descriptionZh": "温暖柔和的落日珊瑚色 Horizon：浅色晴朗暖杏、深色炭蓝霞红，辨识度极高。",
+      "tags": [
+        "horizon",
+        "warm",
+        "coral",
+        "sunset",
+        "light",
+        "dark"
+      ],
+      "featured": false,
+      "defaultMode": "dark",
+      "modes": [
+        "light",
+        "dark"
+      ],
+      "preview": {
+        "light": {
+          "page": "#FDF0ED",
+          "surface": "#FFF9F7",
+          "primary": "#DA103F",
+          "ink": "#2E2326",
+          "accent": "#FBE2E8"
+        },
+        "dark": {
+          "page": "#1C1E26",
+          "surface": "#232530",
+          "primary": "#E95678",
+          "ink": "#E5DCDC",
+          "accent": "#442632"
+        }
+      },
+      "path": "themes/horizon/theme.json",
+      "sha256": "f5e855c966c9b3eaf1b58d78acb2fb382b91bad1b6c760db37792c80cd9c56b6"
+    },
+    {
+      "id": "synthwave-84",
+      "name": "Synthwave '84",
+      "nameZh": "Synthwave '84 合成波",
+      "version": "1.0.0",
+      "author": {
+        "name": "Herdr Pocket",
+        "url": "https://github.com/Crosery/herdr-pocket-themes"
+      },
+      "license": "MIT",
+      "description": "80s retro neon synthwave aesthetics with a clean daylight lilac companion.",
+      "descriptionZh": "80 年代复古霓虹合成波 Synthwave '84，深色魅紫霓粉、浅色清透落日紫。",
+      "tags": [
+        "synthwave",
+        "neon",
+        "retro",
+        "purple",
+        "light",
+        "dark"
+      ],
+      "featured": false,
+      "defaultMode": "dark",
+      "modes": [
+        "light",
+        "dark"
+      ],
+      "preview": {
+        "light": {
+          "page": "#FAF7FC",
+          "surface": "#FFFFFF",
+          "primary": "#C026A3",
+          "ink": "#2B213A",
+          "accent": "#FAE8F7"
+        },
+        "dark": {
+          "page": "#1F1C2C",
+          "surface": "#262335",
+          "primary": "#FF7EDB",
+          "ink": "#F4EEFF",
+          "accent": "#442848"
+        }
+      },
+      "path": "themes/synthwave-84/theme.json",
+      "sha256": "b594672a6a90eff176417052079dfdd149cdc683cfc95a6995837d03a13d010c"
+    },
+    {
+      "id": "shades-of-purple",
+      "name": "Shades of Purple",
+      "nameZh": "Shades of Purple 紫韵极客",
+      "version": "1.0.0",
+      "author": {
+        "name": "Herdr Pocket",
+        "url": "https://github.com/Crosery/herdr-pocket-themes"
+      },
+      "license": "MIT",
+      "description": "Bold royal purple and golden yellow contrast inspired by Shades of Purple, with a clean lilac light mode.",
+      "descriptionZh": "经典极客紫金配色 Shades of Purple，深色浓紫鎏金、浅色干净薰衣草紫。",
+      "tags": [
+        "purple",
+        "gold",
+        "bold",
+        "vscode",
+        "light",
+        "dark"
+      ],
+      "featured": false,
+      "defaultMode": "dark",
+      "modes": [
+        "light",
+        "dark"
+      ],
+      "preview": {
+        "light": {
+          "page": "#FAF8FF",
+          "surface": "#FFFFFF",
+          "primary": "#6D28D9",
+          "ink": "#261E3F",
+          "accent": "#EFE8FE"
+        },
+        "dark": {
+          "page": "#1E1E3F",
+          "surface": "#2D2B55",
+          "primary": "#FAD000",
+          "ink": "#FFFFFF",
+          "accent": "#463F34"
+        }
+      },
+      "path": "themes/shades-of-purple/theme.json",
+      "sha256": "11f328c130ce30cbaee9edad21d13173f3f2e58149bacad3e0611917220512af"
+    },
+    {
+      "id": "cobalt2",
+      "name": "Cobalt2",
+      "nameZh": "Cobalt2 钴蓝经典",
+      "version": "1.0.0",
+      "author": {
+        "name": "Herdr Pocket",
+        "url": "https://github.com/Crosery/herdr-pocket-themes"
+      },
+      "license": "MIT",
+      "description": "Signature deep cobalt blue & vibrant yellow accents paired with crisp alpine blue light mode.",
+      "descriptionZh": "广受欢迎的 Cobalt2 钴蓝明黄配色，深色醒目清晰、浅色洁净冰蓝。",
+      "tags": [
+        "cobalt2",
+        "blue",
+        "yellow",
+        "classic",
+        "light",
+        "dark"
+      ],
+      "featured": false,
+      "defaultMode": "dark",
+      "modes": [
+        "light",
+        "dark"
+      ],
+      "preview": {
+        "light": {
+          "page": "#F5F8FC",
+          "surface": "#FFFFFF",
+          "primary": "#1D4ED8",
+          "ink": "#162A3E",
+          "accent": "#E4EEFD"
+        },
+        "dark": {
+          "page": "#122738",
+          "surface": "#193549",
+          "primary": "#FFC600",
+          "ink": "#FFFFFF",
+          "accent": "#3E3E22"
+        }
+      },
+      "path": "themes/cobalt2/theme.json",
+      "sha256": "b1a833685db1d644f5d18e19e10fdcbd79258378ebf760a7ac62fc9ae651028c"
+    },
+    {
+      "id": "cyberdream",
+      "name": "Cyberdream",
+      "nameZh": "Cyberdream 赛博霓虹",
+      "version": "1.0.0",
+      "author": {
+        "name": "Herdr Pocket",
+        "url": "https://github.com/Crosery/herdr-pocket-themes"
+      },
+      "license": "MIT",
+      "description": "High-contrast obsidian dark with crisp electric cyan & magenta accents, plus clean frost light.",
+      "descriptionZh": "高对比度赛博极客主题 Cyberdream：深色纯黑电光青紫、浅色通透冷白。",
+      "tags": [
+        "cyberdream",
+        "neon",
+        "high-contrast",
+        "modern",
+        "light",
+        "dark"
+      ],
+      "featured": false,
+      "defaultMode": "dark",
+      "modes": [
+        "light",
+        "dark"
+      ],
+      "preview": {
+        "light": {
+          "page": "#F7F9FC",
+          "surface": "#FFFFFF",
+          "primary": "#0066CC",
+          "ink": "#16181A",
+          "accent": "#E2F0FE"
+        },
+        "dark": {
+          "page": "#16181A",
+          "surface": "#1E2124",
+          "primary": "#5EA1FF",
+          "ink": "#FFFFFF",
+          "accent": "#1E2E45"
+        }
+      },
+      "path": "themes/cyberdream/theme.json",
+      "sha256": "7ebdefe32bd57958a08a60c252029eb34eac35f7d3d11683832dc820fa23d4ff"
+    }
+  ],
+  "plugins": [
+    {
+      "id": "ai-browser",
+      "kind": "plugin",
+      "name": "AI Browser",
+      "nameZh": "AI 浏览器协作",
+      "version": "1.0.0",
+      "author": {
+        "name": "Herdr Pocket",
+        "url": "https://github.com/Crosery/herdr-pocket-extensions"
+      },
+      "license": "MIT",
+      "category": "capability",
+      "icon": "globe",
+      "description": "Built-in cross-platform Chromium CDP browser with live tab viewport, action flows, and network capture. Optional zero-dependency mode.",
+      "descriptionZh": "内置跨平台 AI 浏览器，提供页面操作流、主标签画面与接口抓包；默认关闭零依赖，按需启用。",
+      "tags": [
+        "browser",
+        "cdp",
+        "automation",
+        "optional"
+      ],
+      "platforms": [
+        "desktop",
+        "h5",
+        "mobile"
+      ],
+      "featured": true,
+      "optional": true,
+      "requiresRelay": false,
+      "capability": {
+        "pocketPluginId": "ai-browser",
+        "assistantPluginId": "browser",
+        "cli": "herdr-pocket browser",
+        "tools": [
+          "browser_act",
+          "browser_run",
+          "browser_net"
+        ]
+      },
+      "path": "plugins/ai-browser/plugin.json",
+      "sha256": "c1495ea227ead4836e768d875273161a830d022bf5093116d7acdd4540271571"
+    },
+    {
+      "id": "xiaoyang-herdr",
+      "kind": "plugin",
+      "name": "Herdr Orchestrator",
+      "nameZh": "Herdr 终端与空间编排",
+      "version": "1.0.0",
+      "author": {
+        "name": "Herdr Pocket",
+        "url": "https://github.com/Crosery/herdr-pocket-extensions"
+      },
+      "license": "MIT",
+      "category": "capability",
+      "icon": "terminal",
+      "description": "Lets Xiaoyang inspect spaces, list agents, send inputs, and manage terminals across paired computers.",
+      "descriptionZh": "赋予小羊助理空间管理、终端巡检、跨机操作与会话编排能力（13 个工具）。",
+      "tags": [
+        "herdr",
+        "terminal",
+        "agents",
+        "xiaoyang"
+      ],
+      "platforms": [
+        "desktop",
+        "h5",
+        "mobile"
+      ],
+      "featured": true,
+      "optional": false,
+      "requiresRelay": true,
+      "capability": {
+        "assistantPluginId": "herdr",
+        "tools": [
+          "list_agents",
+          "herdr_do"
+        ]
+      },
+      "path": "plugins/xiaoyang-herdr/plugin.json",
+      "sha256": "330e7b48d660d085b13f3f474cafffa4fbbe8a6205993d8486be5cb21630b54e"
+    },
+    {
+      "id": "xiaoyang-uniflo",
+      "kind": "plugin",
+      "name": "Uniflo History & Usage",
+      "nameZh": "Uniflo 会话检索与用量",
+      "version": "1.0.0",
+      "author": {
+        "name": "Herdr Pocket",
+        "url": "https://github.com/Crosery/herdr-pocket-extensions"
+      },
+      "license": "MIT",
+      "category": "capability",
+      "icon": "database",
+      "description": "Cross-session full-text search, conversation history inspection, and token/cost statistics via Uniflo.",
+      "descriptionZh": "通过 Uniflo 查询历史会话、全文检索上下文与统计 Token 消耗（5 个工具）。",
+      "tags": [
+        "uniflo",
+        "history",
+        "search",
+        "usage"
+      ],
+      "platforms": [
+        "desktop",
+        "h5",
+        "mobile"
+      ],
+      "featured": true,
+      "optional": true,
+      "requiresRelay": true,
+      "capability": {
+        "assistantPluginId": "uniflo",
+        "tools": [
+          "search_sessions",
+          "usage"
+        ]
+      },
+      "path": "plugins/xiaoyang-uniflo/plugin.json",
+      "sha256": "d3791bb2ea78a6d9bc92ea93e7e61fc20097a483697d54373daece8336df93b0"
+    },
+    {
+      "id": "xiaoyang-workspace",
+      "kind": "plugin",
+      "name": "Workspace & Git Inspector",
+      "nameZh": "代码库与 Git 检查",
+      "version": "1.0.0",
+      "author": {
+        "name": "Herdr Pocket",
+        "url": "https://github.com/Crosery/herdr-pocket-extensions"
+      },
+      "license": "MIT",
+      "category": "capability",
+      "icon": "folder-search",
+      "description": "Read repository files, search code symbols, and inspect Git diffs and branch status from Xiaoyang.",
+      "descriptionZh": "让小羊助理直接读取工作区文件、检索代码与检查 Git 状态（按需开启）。",
+      "tags": [
+        "git",
+        "code",
+        "workspace",
+        "optional"
+      ],
+      "platforms": [
+        "desktop",
+        "h5",
+        "mobile"
+      ],
+      "featured": false,
+      "optional": true,
+      "requiresRelay": true,
+      "capability": {
+        "assistantPluginId": "workspace",
+        "tools": [
+          "inspect_workspace"
+        ]
+      },
+      "path": "plugins/xiaoyang-workspace/plugin.json",
+      "sha256": "452c8d61e2c97877d068a0960f2e0d08b4526b9d94564d93e57b78e4238a2189"
+    },
+    {
+      "id": "xiaoyang-webfetch",
+      "kind": "plugin",
+      "name": "Webpage Reader",
+      "nameZh": "公开网页正文阅读",
+      "version": "1.0.0",
+      "author": {
+        "name": "Herdr Pocket",
+        "url": "https://github.com/Crosery/herdr-pocket-extensions"
+      },
+      "license": "MIT",
+      "category": "capability",
+      "icon": "book-open",
+      "description": "Fetch public web pages and extract clean readable markdown for Xiaoyang without running a full browser.",
+      "descriptionZh": "轻量抓取公开网页并提取干净正文，无需启动完整浏览器（按需开启）。",
+      "tags": [
+        "web",
+        "fetch",
+        "reader",
+        "optional"
+      ],
+      "platforms": [
+        "desktop",
+        "h5",
+        "mobile"
+      ],
+      "featured": false,
+      "optional": true,
+      "requiresRelay": true,
+      "capability": {
+        "assistantPluginId": "webfetch",
+        "tools": [
+          "fetch_webpage"
+        ]
+      },
+      "path": "plugins/xiaoyang-webfetch/plugin.json",
+      "sha256": "e52a47bf071573ed2bf4fad80c437389061d07a9103a7aa5b6d5d553509b3ef7"
+    },
+    {
+      "id": "xiaoyang-webhooks",
+      "kind": "plugin",
+      "name": "Custom Webhooks",
+      "nameZh": "自定义 Webhook 集成",
+      "version": "1.0.0",
+      "author": {
+        "name": "Herdr Pocket",
+        "url": "https://github.com/Crosery/herdr-pocket-extensions"
+      },
+      "license": "MIT",
+      "category": "capability",
+      "icon": "webhook",
+      "description": "Expose custom HTTP/HTTPS webhooks as callable tools for external notifications, CI triggers, and ops bots.",
+      "descriptionZh": "将外部 HTTP/HTTPS Webhook 注册为可调用工具，联动通知机器人或自动化流水线。",
+      "tags": [
+        "webhook",
+        "notify",
+        "automation",
+        "optional"
+      ],
+      "platforms": [
+        "desktop",
+        "h5",
+        "mobile"
+      ],
+      "featured": false,
+      "optional": true,
+      "requiresRelay": true,
+      "capability": {
+        "assistantPluginId": "webhooks",
+        "tools": [
+          "webhook_*"
+        ]
+      },
+      "path": "plugins/xiaoyang-webhooks/plugin.json",
+      "sha256": "73fb7ec33afca89116b76594aebab72707fce02afabadefa6a4588fb6b825829"
+    },
+    {
+      "id": "webhook-feishu-bot",
+      "kind": "plugin",
+      "name": "Feishu Bot Webhook Pack",
+      "nameZh": "飞书群机器人通知模板",
+      "version": "1.0.0",
+      "author": {
+        "name": "Herdr Pocket",
+        "url": "https://github.com/Crosery/herdr-pocket-extensions"
+      },
+      "license": "MIT",
+      "category": "webhook",
+      "icon": "bell",
+      "description": "One-click preset template to push Agent status, completion summaries, and blocked alerts to a Feishu / Lark group bot.",
+      "descriptionZh": "一键预设飞书 / Lark 群机器人 Webhook，快速推送 Agent 阻塞提醒与任务完成播报。",
+      "tags": [
+        "feishu",
+        "lark",
+        "webhook",
+        "notify"
+      ],
+      "platforms": [
+        "desktop",
+        "h5",
+        "mobile"
+      ],
+      "featured": true,
+      "optional": true,
+      "requiresRelay": true,
+      "webhookPreset": {
+        "defaultName": "飞书群通知",
+        "description": "向飞书自定义机器人推送 Agent 任务完成与阻塞告警",
+        "urlPlaceholder": "https://open.feishu.cn/open-apis/bot/v2/hook/your-hook-id",
+        "secretHeaderPlaceholder": "可选：自定义校验头或签名令牌"
+      },
+      "path": "plugins/webhook-feishu-bot/plugin.json",
+      "sha256": "1bc2105ef0930e322687d4a55936115a0cae4296ebba500faa45b79d0ff69402"
+    },
+    {
+      "id": "webhook-dingtalk-bot",
+      "kind": "plugin",
+      "name": "DingTalk Bot Webhook Pack",
+      "nameZh": "钉钉群机器人通知模板",
+      "version": "1.0.0",
+      "author": {
+        "name": "Herdr Pocket",
+        "url": "https://github.com/Crosery/herdr-pocket-extensions"
+      },
+      "license": "MIT",
+      "category": "webhook",
+      "icon": "bell",
+      "description": "One-click preset template for DingTalk group webhook alerts on long-running Agent tasks.",
+      "descriptionZh": "一键预设钉钉群自定义机器人 Webhook，实时同步长任务进展与异常告警。",
+      "tags": [
+        "dingtalk",
+        "webhook",
+        "notify"
+      ],
+      "platforms": [
+        "desktop",
+        "h5",
+        "mobile"
+      ],
+      "featured": false,
+      "optional": true,
+      "requiresRelay": true,
+      "webhookPreset": {
+        "defaultName": "钉钉群通知",
+        "description": "向钉钉群机器人推送 Agent 进度与等待确认提醒",
+        "urlPlaceholder": "https://oapi.dingtalk.com/robot/send?access_token=your-token",
+        "secretHeaderPlaceholder": "可选：安全校验头"
+      },
+      "path": "plugins/webhook-dingtalk-bot/plugin.json",
+      "sha256": "d7da510fafcce689507af244544daeac2d60a48fbfe1ee8e3b4b0cdce09906c3"
+    },
+    {
+      "id": "webhook-bark-ios",
+      "kind": "plugin",
+      "name": "Bark iOS Push Pack",
+      "nameZh": "Bark iOS 强提醒推送模板",
+      "version": "1.0.0",
+      "author": {
+        "name": "Herdr Pocket",
+        "url": "https://github.com/Crosery/herdr-pocket-extensions"
+      },
+      "license": "MIT",
+      "category": "webhook",
+      "icon": "bell",
+      "description": "Send instant high-priority iOS push notifications via Bark when an Agent needs approval or finishes.",
+      "descriptionZh": "通过 Bark 向 iPhone 推送高优先级强提醒，远程盯 Agent 不错过阻塞确认。",
+      "tags": [
+        "bark",
+        "ios",
+        "push",
+        "webhook"
+      ],
+      "platforms": [
+        "desktop",
+        "h5",
+        "mobile"
+      ],
+      "featured": false,
+      "optional": true,
+      "requiresRelay": true,
+      "webhookPreset": {
+        "defaultName": "Bark 手机强提醒",
+        "description": "通过 Bark 向 iOS 设备发送 Agent 阻塞或完成推送",
+        "urlPlaceholder": "https://api.day.app/your-bark-key/",
+        "secretHeaderPlaceholder": "可选：自建 Bark 鉴权头"
+      },
+      "path": "plugins/webhook-bark-ios/plugin.json",
+      "sha256": "9a853ed145b72fe96f3dab69af29783dcdbe4816c999382e4d35105d182e8e2a"
+    },
+    {
+      "id": "webhook-slack-discord",
+      "kind": "plugin",
+      "name": "Slack / Discord Webhook Pack",
+      "nameZh": "Slack / Discord 告警模板",
+      "version": "1.0.0",
+      "author": {
+        "name": "Herdr Pocket",
+        "url": "https://github.com/Crosery/herdr-pocket-extensions"
+      },
+      "license": "MIT",
+      "category": "webhook",
+      "icon": "webhook",
+      "description": "Pre-configured incoming webhook template for Slack channels and Discord servers.",
+      "descriptionZh": "预置 Slack / Discord Incoming Webhook 模板，适配海外团队频道播报。",
+      "tags": [
+        "slack",
+        "discord",
+        "webhook",
+        "notify"
+      ],
+      "platforms": [
+        "desktop",
+        "h5",
+        "mobile"
+      ],
+      "featured": false,
+      "optional": true,
+      "requiresRelay": true,
+      "webhookPreset": {
+        "defaultName": "Slack / Discord 频道",
+        "description": "向 Slack 或 Discord 频道发送 Agent 状态播报",
+        "urlPlaceholder": "https://hooks.slack.com/services/T000/B000/XXXX",
+        "secretHeaderPlaceholder": "可选：Authorization 令牌"
+      },
+      "path": "plugins/webhook-slack-discord/plugin.json",
+      "sha256": "7a091835502e9856e362149daf66acb49d402ff7bfd5a07d90fca0a447f088f2"
+    },
+    {
+      "id": "prompt-code-reviewer",
+      "kind": "plugin",
+      "name": "Code Reviewer Command Pack",
+      "nameZh": "代码审查专家指令包",
+      "version": "1.0.0",
+      "author": {
+        "name": "Herdr Pocket",
+        "url": "https://github.com/Crosery/herdr-pocket-extensions"
+      },
+      "license": "MIT",
+      "category": "commands",
+      "icon": "code",
+      "description": "Adds /ext-review, /ext-pr, and /ext-security slash commands to Desktop & Mobile chat composers.",
+      "descriptionZh": "安装后在桌面端与移动端输入框 `/` 菜单新增 `/ext-review`、`/ext-pr`、`/ext-security` 代码审查快捷指令。",
+      "tags": [
+        "review",
+        "commands",
+        "security",
+        "git"
+      ],
+      "platforms": [
+        "desktop",
+        "h5",
+        "mobile"
+      ],
+      "featured": true,
+      "optional": true,
+      "requiresRelay": false,
+      "commandCount": 3,
+      "path": "plugins/prompt-code-reviewer/plugin.json",
+      "sha256": "2d7e6c4a93c80c46a431a045b3b040aee9f690aca85d1e44f1adc31c6452233a"
+    },
+    {
+      "id": "prompt-incident-triage",
+      "kind": "plugin",
+      "name": "Incident Triage Command Pack",
+      "nameZh": "线上故障排查指令包",
+      "version": "1.0.0",
+      "author": {
+        "name": "Herdr Pocket",
+        "url": "https://github.com/Crosery/herdr-pocket-extensions"
+      },
+      "license": "MIT",
+      "category": "commands",
+      "icon": "shield-alert",
+      "description": "Adds /ext-triage and /ext-postmortem slash commands for rapid root-cause analysis and postmortem writing.",
+      "descriptionZh": "安装后新增 `/ext-triage`、`/ext-postmortem` 故障定界与复盘文档快捷指令。",
+      "tags": [
+        "ops",
+        "triage",
+        "incident",
+        "commands"
+      ],
+      "platforms": [
+        "desktop",
+        "h5",
+        "mobile"
+      ],
+      "featured": false,
+      "optional": true,
+      "requiresRelay": false,
+      "commandCount": 2,
+      "path": "plugins/prompt-incident-triage/plugin.json",
+      "sha256": "68a6121ebfe554baa7880979481249b2196a1b0df5414d19798744d64c1d0496"
+    },
+    {
+      "id": "prompt-release-notes",
+      "kind": "plugin",
+      "name": "Release Notes Command Pack",
+      "nameZh": "发版与变更日志助手包",
+      "version": "1.0.0",
+      "author": {
+        "name": "Herdr Pocket",
+        "url": "https://github.com/Crosery/herdr-pocket-extensions"
+      },
+      "license": "MIT",
+      "category": "commands",
+      "icon": "file-text",
+      "description": "Adds /ext-changelog and /ext-release-check slash commands for polished bilingual release notes and pre-tag checks.",
+      "descriptionZh": "安装后新增 `/ext-changelog`、`/ext-release-check` 变更日志整理与发版前检查指令。",
+      "tags": [
+        "release",
+        "changelog",
+        "commands",
+        "workflow"
+      ],
+      "platforms": [
+        "desktop",
+        "h5",
+        "mobile"
+      ],
+      "featured": false,
+      "optional": true,
+      "requiresRelay": false,
+      "commandCount": 2,
+      "path": "plugins/prompt-release-notes/plugin.json",
+      "sha256": "af764a74698831ca2588cec33b2c2aae04ac0bc2e2e0a889fc192585f46a51d1"
+    }
+  ]
+}

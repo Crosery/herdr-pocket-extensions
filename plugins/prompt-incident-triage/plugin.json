@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "kind": "plugin",
+  "id": "prompt-incident-triage",
+  "name": "Incident Triage Command Pack",
+  "nameZh": "线上故障排查指令包",
+  "version": "1.0.0",
+  "author": {
+    "name": "Herdr Pocket",
+    "url": "https://github.com/Crosery/herdr-pocket-extensions"
+  },
+  "license": "MIT",
+  "category": "commands",
+  "icon": "shield-alert",
+  "description": "Adds /ext-triage and /ext-postmortem slash commands for rapid root-cause analysis and postmortem writing.",
+  "descriptionZh": "安装后新增 `/ext-triage`、`/ext-postmortem` 故障定界与复盘文档快捷指令。",
+  "tags": [
+    "ops",
+    "triage",
+    "incident",
+    "commands"
+  ],
+  "platforms": [
+    "desktop",
+    "h5",
+    "mobile"
+  ],
+  "optional": true,
+  "requiresRelay": false,
+  "commands": [
+    {
+      "name": "/ext-triage",
+      "description": "快速定位报错根因、影响面与止血/回滚方案",
+      "template": "请按「现象与时间线 → 证据定位（日志/堆栈/代码行）→ 根因假设验证 → 立即止血或回滚方案 → 永久修复建议」五步排查当前问题，所有结论必须附实际证据。"
+    },
+    {
+      "name": "/ext-postmortem",
+      "description": "整理无指责故障复盘与防回归检查清单",
+      "template": "请基于本次排查记录整理一份精简的故障复盘（包含：影响范围与时长、根因链条、暴露的监控/测试盲区、可落地的防回归改进项）。"
+    }
+  ]
+}

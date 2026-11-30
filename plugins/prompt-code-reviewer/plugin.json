@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "kind": "plugin",
+  "id": "prompt-code-reviewer",
+  "name": "Code Reviewer Command Pack",
+  "nameZh": "代码审查专家指令包",
+  "version": "1.0.0",
+  "author": {
+    "name": "Herdr Pocket",
+    "url": "https://github.com/Crosery/herdr-pocket-extensions"
+  },
+  "license": "MIT",
+  "category": "commands",
+  "icon": "code",
+  "description": "Adds /ext-review, /ext-pr, and /ext-security slash commands to Desktop & Mobile chat composers.",
+  "descriptionZh": "安装后在桌面端与移动端输入框 `/` 菜单新增 `/ext-review`、`/ext-pr`、`/ext-security` 代码审查快捷指令。",
+  "tags": [
+    "review",
+    "commands",
+    "security",
+    "git"
+  ],
+  "platforms": [
+    "desktop",
+    "h5",
+    "mobile"
+  ],
+  "optional": true,
+  "requiresRelay": false,
+  "commands": [
+    {
+      "name": "/ext-review",
+      "description": "全面审查当前工作区改动（Bug、边界条件、并发与性能）",
+      "template": "请对当前 git diff 中的所有改动执行严格代码审查：按严重程度列出潜在 Bug、边界条件遗漏、状态竞争、性能隐患与最小修复方案，不要泛泛夸奖。"
+    },
+    {
+      "name": "/ext-pr",
+      "description": "基于当前分支提交生成结构化中文 PR 说明",
+      "template": "请查看当前分支相对主分支的提交与 diff，生成一份简洁、客观的中文 PR 描述（包含：背景与变更摘要、关键文件清单、已验证测试项、潜在影响范围）。"
+    },
+    {
+      "name": "/ext-security",
+      "description": "安全审计：检查注入、越权、密钥泄露与外部输入校验",
+      "template": "请对当前改动做安全专项审计，重点排查命令注入、路径穿越、XSS/CSS 注入、硬编码密钥或私有地址泄露以及未校验的外部输入，并给出定位行号。"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "kind": "plugin",
+  "id": "webhook-bark-ios",
+  "name": "Bark iOS Push Pack",
+  "nameZh": "Bark iOS 强提醒推送模板",
+  "version": "1.0.0",
+  "author": {
+    "name": "Herdr Pocket",
+    "url": "https://github.com/Crosery/herdr-pocket-extensions"
+  },
+  "license": "MIT",
+  "category": "webhook",
+  "icon": "bell",
+  "description": "Send instant high-priority iOS push notifications via Bark when an Agent needs approval or finishes.",
+  "descriptionZh": "通过 Bark 向 iPhone 推送高优先级强提醒，远程盯 Agent 不错过阻塞确认。",
+  "tags": [
+    "bark",
+    "ios",
+    "push",
+    "webhook"
+  ],
+  "platforms": [
+    "desktop",
+    "h5",
+    "mobile"
+  ],
+  "optional": true,
+  "requiresRelay": true,
+  "webhookPreset": {
+    "defaultName": "Bark 手机强提醒",
+    "description": "通过 Bark 向 iOS 设备发送 Agent 阻塞或完成推送",
+    "urlPlaceholder": "https://api.day.app/your-bark-key/",
+    "secretHeaderPlaceholder": "可选：自建 Bark 鉴权头"
+  }
+}

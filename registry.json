@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "store": {
     "id": "herdr-pocket-official",
-    "name": "Herdr Pocket Official Themes",
-    "nameZh": "Herdr Pocket 官方主题商店",
-    "description": "Curated light, minimal white, dark, and classic developer themes for Herdr Pocket.",
-    "descriptionZh": "Herdr Pocket 官方精选主题源，内置极简纯白、深邃暗灰与多款主流开发者配色。",
-    "homepage": "https://github.com/Crosery/herdr-pocket-themes"
+    "name": "Herdr Pocket Extensions",
+    "nameZh": "Herdr Pocket 官方扩展市场",
+    "description": "Official themes and optional plugins marketplace for Herdr Pocket (Desktop, H5, HarmonyOS, Android & iOS).",
+    "descriptionZh": "Herdr Pocket 官方扩展市场：统一提供主流双模式主题包与按需安装的功能插件。",
+    "homepage": "https://github.com/Crosery/herdr-pocket-extensions"
   },
   "updatedAt": "2026-11-30T00:00:00Z",
   "themes": [

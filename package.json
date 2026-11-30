@@ -1,9 +1,9 @@
 {
-  "name": "herdr-pocket-themes",
-  "version": "1.0.0",
+  "name": "herdr-pocket-extensions",
+  "version": "1.1.0",
   "private": true,
   "type": "module",
-  "description": "Official theme store repository and standardized theme pack specification for Herdr Pocket.",
+  "description": "Official Extensions Marketplace repository (themes & optional plugins) for Herdr Pocket.",
   "license": "MIT",
   "scripts": {
     "build:registry": "node scripts/build-registry.mjs",

@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "kind": "plugin",
+  "id": "prompt-release-notes",
+  "name": "Release Notes Command Pack",
+  "nameZh": "发版与变更日志助手包",
+  "version": "1.0.0",
+  "author": {
+    "name": "Herdr Pocket",
+    "url": "https://github.com/Crosery/herdr-pocket-extensions"
+  },
+  "license": "MIT",
+  "category": "commands",
+  "icon": "file-text",
+  "description": "Adds /ext-changelog and /ext-release-check slash commands for polished bilingual release notes and pre-tag checks.",
+  "descriptionZh": "安装后新增 `/ext-changelog`、`/ext-release-check` 变更日志整理与发版前检查指令。",
+  "tags": [
+    "release",
+    "changelog",
+    "commands",
+    "workflow"
+  ],
+  "platforms": [
+    "desktop",
+    "h5",
+    "mobile"
+  ],
+  "optional": true,
+  "requiresRelay": false,
+  "commands": [
+    {
+      "name": "/ext-changelog",
+      "description": "按「更新亮点 / 新增 / 优化 / 修复」整理中文发布说明",
+      "template": "请读取最近一个版本标签以来的提交记录，按「更新亮点、新增功能、交互与体验优化、问题修复、升级说明」结构输出面向用户的中文发布说明，剔除私有路径与敏感信息。"
+    },
+    {
+      "name": "/ext-release-check",
+      "description": "发版前全面核对版本号、测试、构建与敏感信息",
+      "template": "请执行发版前检查：核对所有子包版本号一致、核心单测与类型检查通过、产物构建成功、diff 中无私有域名/IP/密钥/本地路径泄露，并汇总清单。"
+    }
+  ]
+}

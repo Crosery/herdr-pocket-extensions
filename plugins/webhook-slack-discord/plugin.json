@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "kind": "plugin",
+  "id": "webhook-slack-discord",
+  "name": "Slack / Discord Webhook Pack",
+  "nameZh": "Slack / Discord 告警模板",
+  "version": "1.0.0",
+  "author": {
+    "name": "Herdr Pocket",
+    "url": "https://github.com/Crosery/herdr-pocket-extensions"
+  },
+  "license": "MIT",
+  "category": "webhook",
+  "icon": "webhook",
+  "description": "Pre-configured incoming webhook template for Slack channels and Discord servers.",
+  "descriptionZh": "预置 Slack / Discord Incoming Webhook 模板，适配海外团队频道播报。",
+  "tags": [
+    "slack",
+    "discord",
+    "webhook",
+    "notify"
+  ],
+  "platforms": [
+    "desktop",
+    "h5",
+    "mobile"
+  ],
+  "optional": true,
+  "requiresRelay": true,
+  "webhookPreset": {
+    "defaultName": "Slack / Discord 频道",
+    "description": "向 Slack 或 Discord 频道发送 Agent 状态播报",
+    "urlPlaceholder": "https://hooks.slack.com/services/T000/B000/XXXX",
+    "secretHeaderPlaceholder": "可选：Authorization 令牌"
+  }
+}

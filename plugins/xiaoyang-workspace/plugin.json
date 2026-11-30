@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "kind": "plugin",
+  "id": "xiaoyang-workspace",
+  "name": "Workspace & Git Inspector",
+  "nameZh": "代码库与 Git 检查",
+  "version": "1.0.0",
+  "author": {
+    "name": "Herdr Pocket",
+    "url": "https://github.com/Crosery/herdr-pocket-extensions"
+  },
+  "license": "MIT",
+  "category": "capability",
+  "icon": "folder-search",
+  "description": "Read repository files, search code symbols, and inspect Git diffs and branch status from Xiaoyang.",
+  "descriptionZh": "让小羊助理直接读取工作区文件、检索代码与检查 Git 状态（按需开启）。",
+  "tags": [
+    "git",
+    "code",
+    "workspace",
+    "optional"
+  ],
+  "platforms": [
+    "desktop",
+    "h5",
+    "mobile"
+  ],
+  "optional": true,
+  "requiresRelay": true,
+  "capability": {
+    "assistantPluginId": "workspace",
+    "tools": [
+      "inspect_workspace"
+    ]
+  }
+}
