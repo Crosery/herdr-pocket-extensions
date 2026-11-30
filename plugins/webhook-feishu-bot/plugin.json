@@ -3,7 +3,7 @@
   "kind": "plugin",
   "id": "webhook-feishu-bot",
   "name": "Feishu Bot Webhook Pack",
-  "nameZh": "飞书群机器人通知模板",
+  "nameZh": "飞书群机器人",
   "version": "1.0.0",
   "author": {
     "name": "Herdr Pocket",
@@ -13,7 +13,7 @@
   "category": "webhook",
   "icon": "bell",
   "description": "One-click preset template to push Agent status, completion summaries, and blocked alerts to a Feishu / Lark group bot.",
-  "descriptionZh": "一键预设飞书 / Lark 群机器人 Webhook，快速推送 Agent 阻塞提醒与任务完成播报。",
+  "descriptionZh": "推送阻塞提醒与任务通知",
   "tags": [
     "feishu",
     "lark",

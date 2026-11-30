@@ -3,7 +3,7 @@
   "kind": "plugin",
   "id": "xiaoyang-webhooks",
   "name": "Custom Webhooks",
-  "nameZh": "自定义 Webhook 集成",
+  "nameZh": "Webhook",
   "version": "1.0.0",
   "author": {
     "name": "Herdr Pocket",
@@ -13,7 +13,7 @@
   "category": "capability",
   "icon": "webhook",
   "description": "Expose custom HTTP/HTTPS webhooks as callable tools for external notifications, CI triggers, and ops bots.",
-  "descriptionZh": "将外部 HTTP/HTTPS Webhook 注册为可调用工具，联动通知机器人或自动化流水线。",
+  "descriptionZh": "调用外部通知接口",
   "tags": [
     "webhook",
     "notify",

@@ -3,7 +3,7 @@
   "kind": "plugin",
   "id": "ai-browser",
   "name": "AI Browser",
-  "nameZh": "AI 浏览器协作",
+  "nameZh": "AI 浏览器",
   "version": "1.0.0",
   "author": {
     "name": "Herdr Pocket",
@@ -13,7 +13,7 @@
   "category": "capability",
   "icon": "globe",
   "description": "Built-in cross-platform Chromium CDP browser with live tab viewport, action flows, and network capture. Optional zero-dependency mode.",
-  "descriptionZh": "内置跨平台 AI 浏览器，提供页面操作流、主标签画面与接口抓包；默认关闭零依赖，按需启用。",
+  "descriptionZh": "跨平台浏览器，支持操作流与接口抓包",
   "tags": [
     "browser",
     "cdp",

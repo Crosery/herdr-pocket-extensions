@@ -3,7 +3,7 @@
   "kind": "plugin",
   "id": "prompt-code-reviewer",
   "name": "Code Reviewer Command Pack",
-  "nameZh": "代码审查专家指令包",
+  "nameZh": "代码审查指令",
   "version": "1.0.0",
   "author": {
     "name": "Herdr Pocket",
@@ -13,7 +13,7 @@
   "category": "commands",
   "icon": "code",
   "description": "Adds /ext-review, /ext-pr, and /ext-security slash commands to Desktop & Mobile chat composers.",
-  "descriptionZh": "安装后在桌面端与移动端输入框 `/` 菜单新增 `/ext-review`、`/ext-pr`、`/ext-security` 代码审查快捷指令。",
+  "descriptionZh": "/ext-review、/ext-pr、/ext-security",
   "tags": [
     "review",
     "commands",

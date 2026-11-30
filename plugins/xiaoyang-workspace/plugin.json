@@ -3,7 +3,7 @@
   "kind": "plugin",
   "id": "xiaoyang-workspace",
   "name": "Workspace & Git Inspector",
-  "nameZh": "代码库与 Git 检查",
+  "nameZh": "代码与 Git",
   "version": "1.0.0",
   "author": {
     "name": "Herdr Pocket",
@@ -13,7 +13,7 @@
   "category": "capability",
   "icon": "folder-search",
   "description": "Read repository files, search code symbols, and inspect Git diffs and branch status from Xiaoyang.",
-  "descriptionZh": "让小羊助理直接读取工作区文件、检索代码与检查 Git 状态（按需开启）。",
+  "descriptionZh": "文件读取、代码搜索与 Git 状态",
   "tags": [
     "git",
     "code",

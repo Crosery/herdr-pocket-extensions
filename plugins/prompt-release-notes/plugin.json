@@ -3,7 +3,7 @@
   "kind": "plugin",
   "id": "prompt-release-notes",
   "name": "Release Notes Command Pack",
-  "nameZh": "发版与变更日志助手包",
+  "nameZh": "发版日志指令",
   "version": "1.0.0",
   "author": {
     "name": "Herdr Pocket",
@@ -13,7 +13,7 @@
   "category": "commands",
   "icon": "file-text",
   "description": "Adds /ext-changelog and /ext-release-check slash commands for polished bilingual release notes and pre-tag checks.",
-  "descriptionZh": "安装后新增 `/ext-changelog`、`/ext-release-check` 变更日志整理与发版前检查指令。",
+  "descriptionZh": "/ext-changelog、/ext-release-check",
   "tags": [
     "release",
     "changelog",

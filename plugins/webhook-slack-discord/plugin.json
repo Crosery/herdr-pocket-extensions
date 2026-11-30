@@ -3,7 +3,7 @@
   "kind": "plugin",
   "id": "webhook-slack-discord",
   "name": "Slack / Discord Webhook Pack",
-  "nameZh": "Slack / Discord 告警模板",
+  "nameZh": "Slack / Discord",
   "version": "1.0.0",
   "author": {
     "name": "Herdr Pocket",
@@ -13,7 +13,7 @@
   "category": "webhook",
   "icon": "webhook",
   "description": "Pre-configured incoming webhook template for Slack channels and Discord servers.",
-  "descriptionZh": "预置 Slack / Discord Incoming Webhook 模板，适配海外团队频道播报。",
+  "descriptionZh": "向频道推送状态与告警",
   "tags": [
     "slack",
     "discord",

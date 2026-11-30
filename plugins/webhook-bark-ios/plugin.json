@@ -3,7 +3,7 @@
   "kind": "plugin",
   "id": "webhook-bark-ios",
   "name": "Bark iOS Push Pack",
-  "nameZh": "Bark iOS 强提醒推送模板",
+  "nameZh": "Bark iOS 推送",
   "version": "1.0.0",
   "author": {
     "name": "Herdr Pocket",
@@ -13,7 +13,7 @@
   "category": "webhook",
   "icon": "bell",
   "description": "Send instant high-priority iOS push notifications via Bark when an Agent needs approval or finishes.",
-  "descriptionZh": "通过 Bark 向 iPhone 推送高优先级强提醒，远程盯 Agent 不错过阻塞确认。",
+  "descriptionZh": "向 iPhone 发送实时提醒",
   "tags": [
     "bark",
     "ios",

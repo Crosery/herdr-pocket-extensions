@@ -3,7 +3,7 @@
   "kind": "plugin",
   "id": "prompt-incident-triage",
   "name": "Incident Triage Command Pack",
-  "nameZh": "线上故障排查指令包",
+  "nameZh": "故障排查指令",
   "version": "1.0.0",
   "author": {
     "name": "Herdr Pocket",
@@ -13,7 +13,7 @@
   "category": "commands",
   "icon": "shield-alert",
   "description": "Adds /ext-triage and /ext-postmortem slash commands for rapid root-cause analysis and postmortem writing.",
-  "descriptionZh": "安装后新增 `/ext-triage`、`/ext-postmortem` 故障定界与复盘文档快捷指令。",
+  "descriptionZh": "/ext-triage、/ext-postmortem",
   "tags": [
     "ops",
     "triage",

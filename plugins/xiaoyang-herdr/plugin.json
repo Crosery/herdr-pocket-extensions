@@ -3,7 +3,7 @@
   "kind": "plugin",
   "id": "xiaoyang-herdr",
   "name": "Herdr Orchestrator",
-  "nameZh": "Herdr 终端与空间编排",
+  "nameZh": "Herdr",
   "version": "1.0.0",
   "author": {
     "name": "Herdr Pocket",
@@ -13,7 +13,7 @@
   "category": "capability",
   "icon": "terminal",
   "description": "Lets Xiaoyang inspect spaces, list agents, send inputs, and manage terminals across paired computers.",
-  "descriptionZh": "赋予小羊助理空间管理、终端巡检、跨机操作与会话编排能力（13 个工具）。",
+  "descriptionZh": "空间、终端与会话管理",
   "tags": [
     "herdr",
     "terminal",

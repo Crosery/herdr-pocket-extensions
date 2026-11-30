@@ -1253,7 +1253,7 @@
       "id": "ai-browser",
       "kind": "plugin",
       "name": "AI Browser",
-      "nameZh": "AI 浏览器协作",
+      "nameZh": "AI 浏览器",
       "version": "1.0.0",
       "author": {
         "name": "Herdr Pocket",
@@ -1263,7 +1263,7 @@
       "category": "capability",
       "icon": "globe",
       "description": "Built-in cross-platform Chromium CDP browser with live tab viewport, action flows, and network capture. Optional zero-dependency mode.",
-      "descriptionZh": "内置跨平台 AI 浏览器，提供页面操作流、主标签画面与接口抓包；默认关闭零依赖，按需启用。",
+      "descriptionZh": "跨平台浏览器，支持操作流与接口抓包",
       "tags": [
         "browser",
         "cdp",
@@ -1289,13 +1289,13 @@
         ]
       },
       "path": "plugins/ai-browser/plugin.json",
-      "sha256": "c1495ea227ead4836e768d875273161a830d022bf5093116d7acdd4540271571"
+      "sha256": "8e357f76b09c8ddee59d784f28890dd38cafaaf3fa15d5f31f8924f4b6bbe9b9"
     },
     {
       "id": "xiaoyang-herdr",
       "kind": "plugin",
       "name": "Herdr Orchestrator",
-      "nameZh": "Herdr 终端与空间编排",
+      "nameZh": "Herdr",
       "version": "1.0.0",
       "author": {
         "name": "Herdr Pocket",
@@ -1305,7 +1305,7 @@
       "category": "capability",
       "icon": "terminal",
       "description": "Lets Xiaoyang inspect spaces, list agents, send inputs, and manage terminals across paired computers.",
-      "descriptionZh": "赋予小羊助理空间管理、终端巡检、跨机操作与会话编排能力（13 个工具）。",
+      "descriptionZh": "空间、终端与会话管理",
       "tags": [
         "herdr",
         "terminal",
@@ -1328,13 +1328,13 @@
         ]
       },
       "path": "plugins/xiaoyang-herdr/plugin.json",
-      "sha256": "330e7b48d660d085b13f3f474cafffa4fbbe8a6205993d8486be5cb21630b54e"
+      "sha256": "7e07302c8122d164ec159cdf85cc2b2e8bf7a14584b25c8c5d79d5bd9643b707"
     },
     {
       "id": "xiaoyang-uniflo",
       "kind": "plugin",
       "name": "Uniflo History & Usage",
-      "nameZh": "Uniflo 会话检索与用量",
+      "nameZh": "Uniflo",
       "version": "1.0.0",
       "author": {
         "name": "Herdr Pocket",
@@ -1344,7 +1344,7 @@
       "category": "capability",
       "icon": "database",
       "description": "Cross-session full-text search, conversation history inspection, and token/cost statistics via Uniflo.",
-      "descriptionZh": "通过 Uniflo 查询历史会话、全文检索上下文与统计 Token 消耗（5 个工具）。",
+      "descriptionZh": "会话历史、检索与用量查询",
       "tags": [
         "uniflo",
         "history",
@@ -1367,13 +1367,13 @@
         ]
       },
       "path": "plugins/xiaoyang-uniflo/plugin.json",
-      "sha256": "d3791bb2ea78a6d9bc92ea93e7e61fc20097a483697d54373daece8336df93b0"
+      "sha256": "36eea13286026a66fbce8591619f6d0d0efa2316f15d35b64cf75e27500189ae"
     },
     {
       "id": "xiaoyang-workspace",
       "kind": "plugin",
       "name": "Workspace & Git Inspector",
-      "nameZh": "代码库与 Git 检查",
+      "nameZh": "代码与 Git",
       "version": "1.0.0",
       "author": {
         "name": "Herdr Pocket",
@@ -1383,7 +1383,7 @@
       "category": "capability",
       "icon": "folder-search",
       "description": "Read repository files, search code symbols, and inspect Git diffs and branch status from Xiaoyang.",
-      "descriptionZh": "让小羊助理直接读取工作区文件、检索代码与检查 Git 状态（按需开启）。",
+      "descriptionZh": "文件读取、代码搜索与 Git 状态",
       "tags": [
         "git",
         "code",
@@ -1405,13 +1405,13 @@
         ]
       },
       "path": "plugins/xiaoyang-workspace/plugin.json",
-      "sha256": "452c8d61e2c97877d068a0960f2e0d08b4526b9d94564d93e57b78e4238a2189"
+      "sha256": "de0334d81655348b0309a4cc6a14579838e35d2d3c08c45300335d53cdc9671a"
     },
     {
       "id": "xiaoyang-webfetch",
       "kind": "plugin",
       "name": "Webpage Reader",
-      "nameZh": "公开网页正文阅读",
+      "nameZh": "网页阅读",
       "version": "1.0.0",
       "author": {
         "name": "Herdr Pocket",
@@ -1421,7 +1421,7 @@
       "category": "capability",
       "icon": "book-open",
       "description": "Fetch public web pages and extract clean readable markdown for Xiaoyang without running a full browser.",
-      "descriptionZh": "轻量抓取公开网页并提取干净正文，无需启动完整浏览器（按需开启）。",
+      "descriptionZh": "抓取公开网页并提取正文",
       "tags": [
         "web",
         "fetch",
@@ -1443,13 +1443,13 @@
         ]
       },
       "path": "plugins/xiaoyang-webfetch/plugin.json",
-      "sha256": "e52a47bf071573ed2bf4fad80c437389061d07a9103a7aa5b6d5d553509b3ef7"
+      "sha256": "c1c47cdb68f9f22d5a7b8866c3ad236f77c81e13c086662a7d288b84e54da4fe"
     },
     {
       "id": "xiaoyang-webhooks",
       "kind": "plugin",
       "name": "Custom Webhooks",
-      "nameZh": "自定义 Webhook 集成",
+      "nameZh": "Webhook",
       "version": "1.0.0",
       "author": {
         "name": "Herdr Pocket",
@@ -1459,7 +1459,7 @@
       "category": "capability",
       "icon": "webhook",
       "description": "Expose custom HTTP/HTTPS webhooks as callable tools for external notifications, CI triggers, and ops bots.",
-      "descriptionZh": "将外部 HTTP/HTTPS Webhook 注册为可调用工具，联动通知机器人或自动化流水线。",
+      "descriptionZh": "调用外部通知接口",
       "tags": [
         "webhook",
         "notify",
@@ -1481,13 +1481,13 @@
         ]
       },
       "path": "plugins/xiaoyang-webhooks/plugin.json",
-      "sha256": "73fb7ec33afca89116b76594aebab72707fce02afabadefa6a4588fb6b825829"
+      "sha256": "3d2c29eb5d54572e6f0509c2fcfc6a8aca7f29d2ea1c7b8e490a1c1382a176d5"
     },
     {
       "id": "webhook-feishu-bot",
       "kind": "plugin",
       "name": "Feishu Bot Webhook Pack",
-      "nameZh": "飞书群机器人通知模板",
+      "nameZh": "飞书群机器人",
       "version": "1.0.0",
       "author": {
         "name": "Herdr Pocket",
@@ -1497,7 +1497,7 @@
       "category": "webhook",
       "icon": "bell",
       "description": "One-click preset template to push Agent status, completion summaries, and blocked alerts to a Feishu / Lark group bot.",
-      "descriptionZh": "一键预设飞书 / Lark 群机器人 Webhook，快速推送 Agent 阻塞提醒与任务完成播报。",
+      "descriptionZh": "推送阻塞提醒与任务通知",
       "tags": [
         "feishu",
         "lark",
@@ -1519,13 +1519,13 @@
         "secretHeaderPlaceholder": "可选：自定义校验头或签名令牌"
       },
       "path": "plugins/webhook-feishu-bot/plugin.json",
-      "sha256": "1bc2105ef0930e322687d4a55936115a0cae4296ebba500faa45b79d0ff69402"
+      "sha256": "2fbce727e512893e11dabb7246fcfefaec81cff175d0977f2fb9249409f0fbd7"
     },
     {
       "id": "webhook-dingtalk-bot",
       "kind": "plugin",
       "name": "DingTalk Bot Webhook Pack",
-      "nameZh": "钉钉群机器人通知模板",
+      "nameZh": "钉钉群机器人",
       "version": "1.0.0",
       "author": {
         "name": "Herdr Pocket",
@@ -1535,7 +1535,7 @@
       "category": "webhook",
       "icon": "bell",
       "description": "One-click preset template for DingTalk group webhook alerts on long-running Agent tasks.",
-      "descriptionZh": "一键预设钉钉群自定义机器人 Webhook，实时同步长任务进展与异常告警。",
+      "descriptionZh": "同步任务进展与异常告警",
       "tags": [
         "dingtalk",
         "webhook",
@@ -1556,13 +1556,13 @@
         "secretHeaderPlaceholder": "可选：安全校验头"
       },
       "path": "plugins/webhook-dingtalk-bot/plugin.json",
-      "sha256": "d7da510fafcce689507af244544daeac2d60a48fbfe1ee8e3b4b0cdce09906c3"
+      "sha256": "711e2892b4ab8daf34b52fa340bc8809aaffaea3c56c2c130a42a4b4fdedf261"
     },
     {
       "id": "webhook-bark-ios",
       "kind": "plugin",
       "name": "Bark iOS Push Pack",
-      "nameZh": "Bark iOS 强提醒推送模板",
+      "nameZh": "Bark iOS 推送",
       "version": "1.0.0",
       "author": {
         "name": "Herdr Pocket",
@@ -1572,7 +1572,7 @@
       "category": "webhook",
       "icon": "bell",
       "description": "Send instant high-priority iOS push notifications via Bark when an Agent needs approval or finishes.",
-      "descriptionZh": "通过 Bark 向 iPhone 推送高优先级强提醒，远程盯 Agent 不错过阻塞确认。",
+      "descriptionZh": "向 iPhone 发送实时提醒",
       "tags": [
         "bark",
         "ios",
@@ -1594,13 +1594,13 @@
         "secretHeaderPlaceholder": "可选：自建 Bark 鉴权头"
       },
       "path": "plugins/webhook-bark-ios/plugin.json",
-      "sha256": "9a853ed145b72fe96f3dab69af29783dcdbe4816c999382e4d35105d182e8e2a"
+      "sha256": "36917289b07aeb8f925b442dbcc4193849f0f316841cb08b187ea82c0d152974"
     },
     {
       "id": "webhook-slack-discord",
       "kind": "plugin",
       "name": "Slack / Discord Webhook Pack",
-      "nameZh": "Slack / Discord 告警模板",
+      "nameZh": "Slack / Discord",
       "version": "1.0.0",
       "author": {
         "name": "Herdr Pocket",
@@ -1610,7 +1610,7 @@
       "category": "webhook",
       "icon": "webhook",
       "description": "Pre-configured incoming webhook template for Slack channels and Discord servers.",
-      "descriptionZh": "预置 Slack / Discord Incoming Webhook 模板，适配海外团队频道播报。",
+      "descriptionZh": "向频道推送状态与告警",
       "tags": [
         "slack",
         "discord",
@@ -1632,13 +1632,13 @@
         "secretHeaderPlaceholder": "可选：Authorization 令牌"
       },
       "path": "plugins/webhook-slack-discord/plugin.json",
-      "sha256": "7a091835502e9856e362149daf66acb49d402ff7bfd5a07d90fca0a447f088f2"
+      "sha256": "4bea93382de8decd89113183aaac609a43d4e583d363e675b470e6eab22f497d"
     },
     {
       "id": "prompt-code-reviewer",
       "kind": "plugin",
       "name": "Code Reviewer Command Pack",
-      "nameZh": "代码审查专家指令包",
+      "nameZh": "代码审查指令",
       "version": "1.0.0",
       "author": {
         "name": "Herdr Pocket",
@@ -1648,7 +1648,7 @@
       "category": "commands",
       "icon": "code",
       "description": "Adds /ext-review, /ext-pr, and /ext-security slash commands to Desktop & Mobile chat composers.",
-      "descriptionZh": "安装后在桌面端与移动端输入框 `/` 菜单新增 `/ext-review`、`/ext-pr`、`/ext-security` 代码审查快捷指令。",
+      "descriptionZh": "/ext-review、/ext-pr、/ext-security",
       "tags": [
         "review",
         "commands",
@@ -1665,13 +1665,13 @@
       "requiresRelay": false,
       "commandCount": 3,
       "path": "plugins/prompt-code-reviewer/plugin.json",
-      "sha256": "2d7e6c4a93c80c46a431a045b3b040aee9f690aca85d1e44f1adc31c6452233a"
+      "sha256": "deb0c97f1f72d072cbdd8eb4aac4c8122447c63dc83d38fb1cdb195ceee8d797"
     },
     {
       "id": "prompt-incident-triage",
       "kind": "plugin",
       "name": "Incident Triage Command Pack",
-      "nameZh": "线上故障排查指令包",
+      "nameZh": "故障排查指令",
       "version": "1.0.0",
       "author": {
         "name": "Herdr Pocket",
@@ -1681,7 +1681,7 @@
       "category": "commands",
       "icon": "shield-alert",
       "description": "Adds /ext-triage and /ext-postmortem slash commands for rapid root-cause analysis and postmortem writing.",
-      "descriptionZh": "安装后新增 `/ext-triage`、`/ext-postmortem` 故障定界与复盘文档快捷指令。",
+      "descriptionZh": "/ext-triage、/ext-postmortem",
       "tags": [
         "ops",
         "triage",
@@ -1698,13 +1698,13 @@
       "requiresRelay": false,
       "commandCount": 2,
       "path": "plugins/prompt-incident-triage/plugin.json",
-      "sha256": "68a6121ebfe554baa7880979481249b2196a1b0df5414d19798744d64c1d0496"
+      "sha256": "2e99f578d6df30c9e4a1dc5812feb5254483c7c59284e7ffbeed3384ff123fb6"
     },
     {
       "id": "prompt-release-notes",
       "kind": "plugin",
       "name": "Release Notes Command Pack",
-      "nameZh": "发版与变更日志助手包",
+      "nameZh": "发版日志指令",
       "version": "1.0.0",
       "author": {
         "name": "Herdr Pocket",
@@ -1714,7 +1714,7 @@
       "category": "commands",
       "icon": "file-text",
       "description": "Adds /ext-changelog and /ext-release-check slash commands for polished bilingual release notes and pre-tag checks.",
-      "descriptionZh": "安装后新增 `/ext-changelog`、`/ext-release-check` 变更日志整理与发版前检查指令。",
+      "descriptionZh": "/ext-changelog、/ext-release-check",
       "tags": [
         "release",
         "changelog",
@@ -1731,7 +1731,7 @@
       "requiresRelay": false,
       "commandCount": 2,
       "path": "plugins/prompt-release-notes/plugin.json",
-      "sha256": "af764a74698831ca2588cec33b2c2aae04ac0bc2e2e0a889fc192585f46a51d1"
+      "sha256": "deb11cf1873be8903e0c0160b0105cdde9ea9ae0e2e316546f2b1616ec994254"
     }
   ]
 }
