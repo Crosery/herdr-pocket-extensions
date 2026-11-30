@@ -1,0 +1,63 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/Crosery/herdr-pocket-themes/main/schema/registry.v1.schema.json",
+  "title": "Herdr Pocket Theme Store Registry v1",
+  "description": "Index manifest served by any official or third-party Herdr Pocket Theme Store source.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "store", "updatedAt", "themes"],
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "store": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "name", "nameZh", "homepage"],
+      "properties": {
+        "id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]{1,47}$" },
+        "name": { "type": "string", "minLength": 2, "maxLength": 64 },
+        "nameZh": { "type": "string", "minLength": 1, "maxLength": 64 },
+        "description": { "type": "string", "maxLength": 240 },
+        "descriptionZh": { "type": "string", "maxLength": 240 },
+        "homepage": { "type": "string", "pattern": "^https://" }
+      }
+    },
+    "updatedAt": { "type": "string" },
+    "themes": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id", "name", "nameZh", "version", "author", "license",
+          "description", "descriptionZh", "tags", "defaultMode", "modes",
+          "preview", "path", "sha256"
+        ],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]{1,47}$" },
+          "name": { "type": "string" },
+          "nameZh": { "type": "string" },
+          "version": { "type": "string" },
+          "author": {
+            "type": "object",
+            "required": ["name"],
+            "properties": {
+              "name": { "type": "string" },
+              "url": { "type": "string" }
+            }
+          },
+          "license": { "type": "string" },
+          "description": { "type": "string" },
+          "descriptionZh": { "type": "string" },
+          "tags": { "type": "array", "items": { "type": "string" } },
+          "featured": { "type": "boolean" },
+          "defaultMode": { "type": "string", "enum": ["light", "dark"] },
+          "modes": { "type": "array", "items": { "type": "string", "enum": ["light", "dark"] } },
+          "preview": { "type": "object" },
+          "path": { "type": "string", "pattern": "^themes/[a-z0-9-]+/theme\\.json$" },
+          "sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" }
+        }
+      }
+    }
+  }
+}

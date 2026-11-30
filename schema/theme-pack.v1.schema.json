@@ -1,0 +1,262 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/Crosery/herdr-pocket-themes/main/schema/theme-pack.v1.schema.json",
+  "title": "Herdr Pocket Theme Pack v1",
+  "description": "Standardized theme pack manifest for Herdr Pocket desktop, web, and HarmonyOS clients.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "id",
+    "name",
+    "nameZh",
+    "version",
+    "author",
+    "license",
+    "description",
+    "descriptionZh",
+    "tags",
+    "defaultMode",
+    "modes",
+    "preview",
+    "variants"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]{1,47}$"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 2,
+      "maxLength": 48
+    },
+    "nameZh": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 48
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
+    },
+    "author": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name"],
+      "properties": {
+        "name": { "type": "string", "minLength": 1, "maxLength": 64 },
+        "url": { "type": "string", "pattern": "^https://" }
+      }
+    },
+    "license": {
+      "type": "string",
+      "enum": ["MIT", "Apache-2.0", "BSD-2-Clause", "BSD-3-Clause", "ISC", "MPL-2.0", "CC0-1.0", "GPL-3.0-only", "AGPL-3.0-only"]
+    },
+    "description": {
+      "type": "string",
+      "minLength": 6,
+      "maxLength": 240
+    },
+    "descriptionZh": {
+      "type": "string",
+      "minLength": 4,
+      "maxLength": 240
+    },
+    "tags": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 8,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9][a-z0-9-]{0,23}$"
+      }
+    },
+    "defaultMode": {
+      "type": "string",
+      "enum": ["light", "dark"]
+    },
+    "modes": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 2,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "enum": ["light", "dark"]
+      }
+    },
+    "preview": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "light": { "$ref": "#/$defs/previewSwatches" },
+        "dark": { "$ref": "#/$defs/previewSwatches" }
+      }
+    },
+    "variants": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "light": { "$ref": "#/$defs/themeVariant" },
+        "dark": { "$ref": "#/$defs/themeVariant" }
+      }
+    }
+  },
+  "$defs": {
+    "hexColor": {
+      "type": "string",
+      "pattern": "^#[0-9a-fA-F]{6}([0-9a-fA-F]{2})?$"
+    },
+    "cssValue": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 600
+    },
+    "previewSwatches": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["page", "surface", "primary", "ink", "accent"],
+      "properties": {
+        "page": { "$ref": "#/$defs/hexColor" },
+        "surface": { "$ref": "#/$defs/hexColor" },
+        "primary": { "$ref": "#/$defs/hexColor" },
+        "ink": { "$ref": "#/$defs/hexColor" },
+        "accent": { "$ref": "#/$defs/hexColor" }
+      }
+    },
+    "terminalPalette": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "background", "foreground", "cursor", "cursorAccent", "selectionBackground",
+        "black", "red", "green", "yellow", "blue", "magenta", "cyan", "white",
+        "brightBlack", "brightRed", "brightGreen", "brightYellow", "brightBlue", "brightMagenta", "brightCyan", "brightWhite"
+      ],
+      "properties": {
+        "background": { "$ref": "#/$defs/cssValue" },
+        "foreground": { "$ref": "#/$defs/cssValue" },
+        "cursor": { "$ref": "#/$defs/cssValue" },
+        "cursorAccent": { "$ref": "#/$defs/cssValue" },
+        "selectionBackground": { "$ref": "#/$defs/cssValue" },
+        "black": { "$ref": "#/$defs/cssValue" },
+        "red": { "$ref": "#/$defs/cssValue" },
+        "green": { "$ref": "#/$defs/cssValue" },
+        "yellow": { "$ref": "#/$defs/cssValue" },
+        "blue": { "$ref": "#/$defs/cssValue" },
+        "magenta": { "$ref": "#/$defs/cssValue" },
+        "cyan": { "$ref": "#/$defs/cssValue" },
+        "white": { "$ref": "#/$defs/cssValue" },
+        "brightBlack": { "$ref": "#/$defs/cssValue" },
+        "brightRed": { "$ref": "#/$defs/cssValue" },
+        "brightGreen": { "$ref": "#/$defs/cssValue" },
+        "brightYellow": { "$ref": "#/$defs/cssValue" },
+        "brightBlue": { "$ref": "#/$defs/cssValue" },
+        "brightMagenta": { "$ref": "#/$defs/cssValue" },
+        "brightCyan": { "$ref": "#/$defs/cssValue" },
+        "brightWhite": { "$ref": "#/$defs/cssValue" }
+      }
+    },
+    "themeVariant": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["tokens", "terminal"],
+      "properties": {
+        "tokens": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "page", "page-top", "page-bottom",
+            "surface", "surface-2", "surface-3",
+            "glass", "glass-strong",
+            "divider", "line-soft", "line-pink",
+            "ink", "muted", "faint",
+            "primary", "primary-hover", "on-primary",
+            "accent-text", "accent-soft",
+            "lav", "lav-text", "lav-soft",
+            "mint-text", "mint-soft",
+            "sky-text", "sky-soft",
+            "blush-text", "blush-soft",
+            "warn-text", "warn-soft",
+            "idle-text", "idle-soft",
+            "tp-term-bg", "tp-term-fg", "tp-term-scroll", "tp-term-scroll-hover", "tp-term-drop-bg", "tp-term-drop-fg",
+            "syn-comment", "syn-keyword", "syn-string", "syn-number", "syn-type", "syn-fn",
+            "syn-prop", "syn-operator", "syn-tag", "syn-attr", "syn-var", "syn-punct",
+            "shadow-sm", "shadow", "shadow-lg", "btn-glow", "ring-focus", "aura"
+          ],
+          "properties": {
+            "page": { "$ref": "#/$defs/cssValue" },
+            "page-top": { "$ref": "#/$defs/cssValue" },
+            "page-bottom": { "$ref": "#/$defs/cssValue" },
+            "surface": { "$ref": "#/$defs/cssValue" },
+            "surface-2": { "$ref": "#/$defs/cssValue" },
+            "surface-3": { "$ref": "#/$defs/cssValue" },
+            "glass": { "$ref": "#/$defs/cssValue" },
+            "glass-strong": { "$ref": "#/$defs/cssValue" },
+            "divider": { "$ref": "#/$defs/cssValue" },
+            "line-soft": { "$ref": "#/$defs/cssValue" },
+            "line-pink": { "$ref": "#/$defs/cssValue" },
+            "ink": { "$ref": "#/$defs/cssValue" },
+            "muted": { "$ref": "#/$defs/cssValue" },
+            "faint": { "$ref": "#/$defs/cssValue" },
+            "primary": { "$ref": "#/$defs/cssValue" },
+            "primary-hover": { "$ref": "#/$defs/cssValue" },
+            "on-primary": { "$ref": "#/$defs/cssValue" },
+            "accent-text": { "$ref": "#/$defs/cssValue" },
+            "accent-soft": { "$ref": "#/$defs/cssValue" },
+            "lav": { "$ref": "#/$defs/cssValue" },
+            "lav-text": { "$ref": "#/$defs/cssValue" },
+            "lav-soft": { "$ref": "#/$defs/cssValue" },
+            "mint-text": { "$ref": "#/$defs/cssValue" },
+            "mint-soft": { "$ref": "#/$defs/cssValue" },
+            "sky-text": { "$ref": "#/$defs/cssValue" },
+            "sky-soft": { "$ref": "#/$defs/cssValue" },
+            "blush-text": { "$ref": "#/$defs/cssValue" },
+            "blush-soft": { "$ref": "#/$defs/cssValue" },
+            "warn-text": { "$ref": "#/$defs/cssValue" },
+            "warn-soft": { "$ref": "#/$defs/cssValue" },
+            "idle-text": { "$ref": "#/$defs/cssValue" },
+            "idle-soft": { "$ref": "#/$defs/cssValue" },
+            "tp-term-bg": { "$ref": "#/$defs/cssValue" },
+            "tp-term-fg": { "$ref": "#/$defs/cssValue" },
+            "tp-term-scroll": { "$ref": "#/$defs/cssValue" },
+            "tp-term-scroll-hover": { "$ref": "#/$defs/cssValue" },
+            "tp-term-drop-bg": { "$ref": "#/$defs/cssValue" },
+            "tp-term-drop-fg": { "$ref": "#/$defs/cssValue" },
+            "syn-comment": { "$ref": "#/$defs/cssValue" },
+            "syn-keyword": { "$ref": "#/$defs/cssValue" },
+            "syn-string": { "$ref": "#/$defs/cssValue" },
+            "syn-number": { "$ref": "#/$defs/cssValue" },
+            "syn-type": { "$ref": "#/$defs/cssValue" },
+            "syn-fn": { "$ref": "#/$defs/cssValue" },
+            "syn-prop": { "$ref": "#/$defs/cssValue" },
+            "syn-operator": { "$ref": "#/$defs/cssValue" },
+            "syn-tag": { "$ref": "#/$defs/cssValue" },
+            "syn-attr": { "$ref": "#/$defs/cssValue" },
+            "syn-var": { "$ref": "#/$defs/cssValue" },
+            "syn-punct": { "$ref": "#/$defs/cssValue" },
+            "shadow-sm": { "$ref": "#/$defs/cssValue" },
+            "shadow": { "$ref": "#/$defs/cssValue" },
+            "shadow-lg": { "$ref": "#/$defs/cssValue" },
+            "btn-glow": { "$ref": "#/$defs/cssValue" },
+            "ring-focus": { "$ref": "#/$defs/cssValue" },
+            "aura": { "$ref": "#/$defs/cssValue" },
+            "r-xs": { "$ref": "#/$defs/cssValue" },
+            "r-sm": { "$ref": "#/$defs/cssValue" },
+            "r-md": { "$ref": "#/$defs/cssValue" },
+            "r-card": { "$ref": "#/$defs/cssValue" },
+            "r-xl": { "$ref": "#/$defs/cssValue" },
+            "font-body": { "$ref": "#/$defs/cssValue" },
+            "font-cute": { "$ref": "#/$defs/cssValue" },
+            "font-mono": { "$ref": "#/$defs/cssValue" }
+          }
+        },
+        "terminal": { "$ref": "#/$defs/terminalPalette" }
+      }
+    }
+  }
+}

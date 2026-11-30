@@ -1,0 +1,533 @@
+{
+  "schemaVersion": 1,
+  "store": {
+    "id": "herdr-pocket-official",
+    "name": "Herdr Pocket Official Themes",
+    "nameZh": "Herdr Pocket 官方主题商店",
+    "description": "Curated light, minimal white, dark, and classic developer themes for Herdr Pocket.",
+    "descriptionZh": "Herdr Pocket 官方精选主题源，内置极简纯白、深邃暗灰与多款主流开发者配色。",
+    "homepage": "https://github.com/Crosery/herdr-pocket-themes"
+  },
+  "updatedAt": "2026-11-30T00:00:00Z",
+  "themes": [
+    {
+      "id": "blush-pink",
+      "name": "Blush Pink",
+      "nameZh": "樱粉默认",
+      "version": "1.0.0",
+      "author": {
+        "name": "Herdr Pocket",
+        "url": "https://github.com/Crosery/herdr-pocket-themes"
+      },
+      "license": "MIT",
+      "description": "Herdr Pocket's signature warm blush pink & lavender light and dark theme.",
+      "descriptionZh": "Herdr Pocket 原生樱粉与浅紫设计语言，柔和通透、辨识度高。",
+      "tags": [
+        "default",
+        "pink",
+        "warm",
+        "light",
+        "dark"
+      ],
+      "featured": true,
+      "defaultMode": "light",
+      "modes": [
+        "light",
+        "dark"
+      ],
+      "preview": {
+        "light": {
+          "page": "#FBF4FC",
+          "surface": "#FFFFFF",
+          "primary": "#FF8FB3",
+          "ink": "#4A3B5C",
+          "accent": "#FFE3EC"
+        },
+        "dark": {
+          "page": "#1E1A26",
+          "surface": "#27212F",
+          "primary": "#FF7EA8",
+          "ink": "#F3EDF7",
+          "accent": "#4A2B3A"
+        }
+      },
+      "path": "themes/blush-pink/theme.json",
+      "sha256": "772a9ee1c7d51cb124cdb49950271b2d2a36d355a9406caa83e2f9f2c80af216"
+    },
+    {
+      "id": "minimal-white",
+      "name": "Minimal White",
+      "nameZh": "极简纯白",
+      "version": "1.0.0",
+      "author": {
+        "name": "Herdr Pocket",
+        "url": "https://github.com/Crosery/herdr-pocket-themes"
+      },
+      "license": "MIT",
+      "description": "Crisp paper-white minimalism with neutral grays and restrained cobalt accents, plus a matching carbon dark mode.",
+      "descriptionZh": "干净克制的极简纯白配色，纯白纸面搭配中性冷灰与蓝灰点缀，长时间编码零干扰。",
+      "tags": [
+        "minimal",
+        "white",
+        "clean",
+        "light",
+        "dark"
+      ],
+      "featured": true,
+      "defaultMode": "light",
+      "modes": [
+        "light",
+        "dark"
+      ],
+      "preview": {
+        "light": {
+          "page": "#F7F8FA",
+          "surface": "#FFFFFF",
+          "primary": "#18181B",
+          "ink": "#18181B",
+          "accent": "#EFF6FF"
+        },
+        "dark": {
+          "page": "#0E0F12",
+          "surface": "#16171C",
+          "primary": "#E4E4E7",
+          "ink": "#F4F4F5",
+          "accent": "#1E293B"
+        }
+      },
+      "path": "themes/minimal-white/theme.json",
+      "sha256": "a4755b50f51550f7e677b1376a71d3fdba2e3ca793cd3e09bee13d287a636e67"
+    },
+    {
+      "id": "obsidian-slate",
+      "name": "Obsidian Slate",
+      "nameZh": "静谧暗灰",
+      "version": "1.0.0",
+      "author": {
+        "name": "Herdr Pocket",
+        "url": "https://github.com/Crosery/herdr-pocket-themes"
+      },
+      "license": "MIT",
+      "description": "Neutral Linear-inspired graphite dark mode with high-clarity indigo accents and a soft stone light mode.",
+      "descriptionZh": "中性无色偏石墨深色（Linear / Raycast 质感），搭配素雅雾灰浅色模式。",
+      "tags": [
+        "dark",
+        "minimal",
+        "slate",
+        "neutral"
+      ],
+      "featured": true,
+      "defaultMode": "dark",
+      "modes": [
+        "light",
+        "dark"
+      ],
+      "preview": {
+        "light": {
+          "page": "#F3F4F6",
+          "surface": "#FFFFFF",
+          "primary": "#4F46E5",
+          "ink": "#0F172A",
+          "accent": "#EEF2FF"
+        },
+        "dark": {
+          "page": "#121318",
+          "surface": "#1A1C24",
+          "primary": "#818CF8",
+          "ink": "#F1F5F9",
+          "accent": "#25294A"
+        }
+      },
+      "path": "themes/obsidian-slate/theme.json",
+      "sha256": "78c39ee464a51b301276ddce7db0ecc7a23ea3d5e29c24f405048e36a8b4ff0c"
+    },
+    {
+      "id": "catppuccin",
+      "name": "Catppuccin",
+      "nameZh": "Catppuccin 柔彩",
+      "version": "1.0.0",
+      "author": {
+        "name": "Herdr Pocket",
+        "url": "https://github.com/Crosery/herdr-pocket-themes"
+      },
+      "license": "MIT",
+      "description": "Soothing pastel theme pairing Catppuccin Latte (light) with Catppuccin Mocha (dark).",
+      "descriptionZh": "经典 Catppuccin 配色，浅色为 Latte、深色为 Mocha，温和护眼且语法区分清晰。",
+      "tags": [
+        "catppuccin",
+        "pastel",
+        "classic",
+        "light",
+        "dark"
+      ],
+      "featured": true,
+      "defaultMode": "dark",
+      "modes": [
+        "light",
+        "dark"
+      ],
+      "preview": {
+        "light": {
+          "page": "#EFF1F5",
+          "surface": "#FFFFFF",
+          "primary": "#8839EF",
+          "ink": "#4C4F69",
+          "accent": "#EFE6FD"
+        },
+        "dark": {
+          "page": "#181825",
+          "surface": "#1E1E2E",
+          "primary": "#CBA6F7",
+          "ink": "#CDD6F4",
+          "accent": "#332948"
+        }
+      },
+      "path": "themes/catppuccin/theme.json",
+      "sha256": "68ec0a66eade86a48f1e6a10c2473d9347e48c2620590c9fa0f14a69e392dd55"
+    },
+    {
+      "id": "tokyo-night",
+      "name": "Tokyo Night",
+      "nameZh": "东京夜色",
+      "version": "1.0.0",
+      "author": {
+        "name": "Herdr Pocket",
+        "url": "https://github.com/Crosery/herdr-pocket-themes"
+      },
+      "license": "MIT",
+      "description": "Clean indigo night aesthetic pairing Tokyo Night Day (light) and Tokyo Night (dark).",
+      "descriptionZh": "高人气 Tokyo Night 开发者配色，深靛蓝夜色搭配清透日间浅色变体。",
+      "tags": [
+        "tokyo-night",
+        "blue",
+        "indigo",
+        "classic",
+        "dark"
+      ],
+      "featured": true,
+      "defaultMode": "dark",
+      "modes": [
+        "light",
+        "dark"
+      ],
+      "preview": {
+        "light": {
+          "page": "#E9EBF2",
+          "surface": "#FAFBFD",
+          "primary": "#2E7DE9",
+          "ink": "#3760BF",
+          "accent": "#E1EEFE"
+        },
+        "dark": {
+          "page": "#16161E",
+          "surface": "#1A1B26",
+          "primary": "#7AA2F7",
+          "ink": "#C0CAF5",
+          "accent": "#222E4D"
+        }
+      },
+      "path": "themes/tokyo-night/theme.json",
+      "sha256": "1ca5bd2bb5ce86ca7b55b01020afb194e1ced66d3b64726ad7e7af55d93e4c19"
+    },
+    {
+      "id": "nord",
+      "name": "Nord",
+      "nameZh": "北欧极光",
+      "version": "1.0.0",
+      "author": {
+        "name": "Herdr Pocket",
+        "url": "https://github.com/Crosery/herdr-pocket-themes"
+      },
+      "license": "MIT",
+      "description": "Arctic bluish-gray calm pairing Snow Storm (light) with Polar Night (dark).",
+      "descriptionZh": "经典 Nord 北欧极地冷蓝灰配色，柔和克制、低视觉疲劳。",
+      "tags": [
+        "nord",
+        "arctic",
+        "calm",
+        "classic"
+      ],
+      "featured": true,
+      "defaultMode": "dark",
+      "modes": [
+        "light",
+        "dark"
+      ],
+      "preview": {
+        "light": {
+          "page": "#ECEFF4",
+          "surface": "#FAFBFD",
+          "primary": "#5E81AC",
+          "ink": "#2E3440",
+          "accent": "#E3ECF5"
+        },
+        "dark": {
+          "page": "#242933",
+          "surface": "#2E3440",
+          "primary": "#88C0D0",
+          "ink": "#ECEFF4",
+          "accent": "#293C46"
+        }
+      },
+      "path": "themes/nord/theme.json",
+      "sha256": "89fff173a59f446435239031fc5cba59956283ece9fa7fd76c837a75c2f9f2eb"
+    },
+    {
+      "id": "rose-pine",
+      "name": "Rosé Pine",
+      "nameZh": "松雾玫瑰",
+      "version": "1.0.0",
+      "author": {
+        "name": "Herdr Pocket",
+        "url": "https://github.com/Crosery/herdr-pocket-themes"
+      },
+      "license": "MIT",
+      "description": "All natural pine, faux fur and a bit of soho vibes — Dawn (light) and Main (dark).",
+      "descriptionZh": "松木、柔雾与暖金诗意调色，提供 Dawn 浅色与 Main 深色双版本。",
+      "tags": [
+        "rose-pine",
+        "warm",
+        "cozy",
+        "classic"
+      ],
+      "featured": false,
+      "defaultMode": "dark",
+      "modes": [
+        "light",
+        "dark"
+      ],
+      "preview": {
+        "light": {
+          "page": "#FAF4ED",
+          "surface": "#FFFAF3",
+          "primary": "#D7827E",
+          "ink": "#575279",
+          "accent": "#FBE8E6"
+        },
+        "dark": {
+          "page": "#191724",
+          "surface": "#1F1D2E",
+          "primary": "#EBBCBA",
+          "ink": "#E0DEF4",
+          "accent": "#3E2C36"
+        }
+      },
+      "path": "themes/rose-pine/theme.json",
+      "sha256": "feaefd2d46baa4c023b70cb65c00419689e6da4da1c34b043a4639e08bd8fd79"
+    },
+    {
+      "id": "github-clean",
+      "name": "GitHub Clean",
+      "nameZh": "GitHub 工程风",
+      "version": "1.0.0",
+      "author": {
+        "name": "Herdr Pocket",
+        "url": "https://github.com/Crosery/herdr-pocket-themes"
+      },
+      "license": "MIT",
+      "description": "GitHub Primer-inspired light and dark themes built for code reviews and long terminal sessions.",
+      "descriptionZh": "GitHub Primer 风格高清晰度配色，适合代码审阅与多终端长时间协作。",
+      "tags": [
+        "github",
+        "clean",
+        "minimal",
+        "classic"
+      ],
+      "featured": false,
+      "defaultMode": "light",
+      "modes": [
+        "light",
+        "dark"
+      ],
+      "preview": {
+        "light": {
+          "page": "#F6F8FA",
+          "surface": "#FFFFFF",
+          "primary": "#0969DA",
+          "ink": "#1F2328",
+          "accent": "#DDF4FF"
+        },
+        "dark": {
+          "page": "#0D1117",
+          "surface": "#161B22",
+          "primary": "#58A6FF",
+          "ink": "#E6EDF3",
+          "accent": "#1A2E47"
+        }
+      },
+      "path": "themes/github-clean/theme.json",
+      "sha256": "970eccda0205591cc50c906b5135c8a11aed868980e0e3a61e4d78dfabc98121"
+    },
+    {
+      "id": "dracula",
+      "name": "Dracula",
+      "nameZh": "德古拉暗紫",
+      "version": "1.0.0",
+      "author": {
+        "name": "Herdr Pocket",
+        "url": "https://github.com/Crosery/herdr-pocket-themes"
+      },
+      "license": "MIT",
+      "description": "Iconic high-contrast Dracula dark theme paired with a crisp Alucard light theme.",
+      "descriptionZh": "经典高辨识度 Dracula 暗紫主题，配以清爽 Alucard 浅色变体。",
+      "tags": [
+        "dracula",
+        "purple",
+        "vibrant",
+        "classic"
+      ],
+      "featured": false,
+      "defaultMode": "dark",
+      "modes": [
+        "light",
+        "dark"
+      ],
+      "preview": {
+        "light": {
+          "page": "#F6F5F0",
+          "surface": "#FFFDF9",
+          "primary": "#644AC9",
+          "ink": "#1F1F1F",
+          "accent": "#EDE8FC"
+        },
+        "dark": {
+          "page": "#21222C",
+          "surface": "#282A36",
+          "primary": "#BD93F9",
+          "ink": "#F8F8F2",
+          "accent": "#382D54"
+        }
+      },
+      "path": "themes/dracula/theme.json",
+      "sha256": "db9818bf676fd43319f028a6b8984af63e46607941d112b3988a9ff99fcae8a5"
+    },
+    {
+      "id": "solarized",
+      "name": "Solarized",
+      "nameZh": "Solarized 经典",
+      "version": "1.0.0",
+      "author": {
+        "name": "Herdr Pocket",
+        "url": "https://github.com/Crosery/herdr-pocket-themes"
+      },
+      "license": "MIT",
+      "description": "Precision low-glare Solarized Light and Solarized Dark palettes.",
+      "descriptionZh": "经典低眩光 Solarized 暖米浅色与深青深色配色，久看舒适不刺眼。",
+      "tags": [
+        "solarized",
+        "low-glare",
+        "classic"
+      ],
+      "featured": false,
+      "defaultMode": "light",
+      "modes": [
+        "light",
+        "dark"
+      ],
+      "preview": {
+        "light": {
+          "page": "#EEE8D5",
+          "surface": "#FDF6E3",
+          "primary": "#268BD2",
+          "ink": "#073642",
+          "accent": "#DCECF5"
+        },
+        "dark": {
+          "page": "#00212B",
+          "surface": "#002B36",
+          "primary": "#2AA198",
+          "ink": "#EEE8D5",
+          "accent": "#0C3E42"
+        }
+      },
+      "path": "themes/solarized/theme.json",
+      "sha256": "e62f65f0a28118d950879ecc8b186aa00af93e5ca3219b009470e3bdd3ae500f"
+    },
+    {
+      "id": "gruvbox",
+      "name": "Gruvbox",
+      "nameZh": "Gruvbox 复古暖调",
+      "version": "1.0.0",
+      "author": {
+        "name": "Herdr Pocket",
+        "url": "https://github.com/Crosery/herdr-pocket-themes"
+      },
+      "license": "MIT",
+      "description": "Retro groove warm earth-tone theme with Soft Light and Dark variants.",
+      "descriptionZh": "复古暖调大地色系 Gruvbox，浅色温润纸感、深色沉稳护眼。",
+      "tags": [
+        "gruvbox",
+        "warm",
+        "retro",
+        "classic"
+      ],
+      "featured": false,
+      "defaultMode": "dark",
+      "modes": [
+        "light",
+        "dark"
+      ],
+      "preview": {
+        "light": {
+          "page": "#F2E5BC",
+          "surface": "#FBF1C7",
+          "primary": "#AF3A03",
+          "ink": "#3C3836",
+          "accent": "#F6DFC9"
+        },
+        "dark": {
+          "page": "#1D2021",
+          "surface": "#282828",
+          "primary": "#FABD2F",
+          "ink": "#EBDBB2",
+          "accent": "#44371B"
+        }
+      },
+      "path": "themes/gruvbox/theme.json",
+      "sha256": "2636141653fe63587e4553dfe27cae30167af2db17b2da105e8480ed9b60af66"
+    },
+    {
+      "id": "everforest",
+      "name": "Everforest",
+      "nameZh": "森屿护眼绿",
+      "version": "1.0.0",
+      "author": {
+        "name": "Herdr Pocket",
+        "url": "https://github.com/Crosery/herdr-pocket-themes"
+      },
+      "license": "MIT",
+      "description": "Comfortable, natural green-based light and dark palette designed to reduce eye strain.",
+      "descriptionZh": "柔和自然的森林绿系配色，低饱和暖底有效缓解长时间盯屏疲劳。",
+      "tags": [
+        "everforest",
+        "green",
+        "nature",
+        "eye-care"
+      ],
+      "featured": false,
+      "defaultMode": "dark",
+      "modes": [
+        "light",
+        "dark"
+      ],
+      "preview": {
+        "light": {
+          "page": "#F3EAD3",
+          "surface": "#FDF6E3",
+          "primary": "#5B8C45",
+          "ink": "#3C4841",
+          "accent": "#E4EFE0"
+        },
+        "dark": {
+          "page": "#232A2E",
+          "surface": "#2D353B",
+          "primary": "#A7C080",
+          "ink": "#D3C6AA",
+          "accent": "#354231"
+        }
+      },
+      "path": "themes/everforest/theme.json",
+      "sha256": "1177f29ddbd6564f64a3e59c96abfc8ca0a8e8abf9b1485c518bc4cb2347f712"
+    }
+  ]
+}
