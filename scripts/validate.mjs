@@ -7,6 +7,7 @@ import { fileURLToPath } from "node:url";
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const THEMES_DIR = join(ROOT, "themes");
 const PLUGINS_DIR = join(ROOT, "plugins");
+const ICON_THEMES_DIR = join(ROOT, "icon-themes");
 const REGISTRY_PATH = join(ROOT, "registry.json");
 const EXTENSIONS_PATH = join(ROOT, "extensions.json");
 
@@ -46,6 +47,8 @@ const ALLOWED_PLUGIN_ICONS = new Set([
   "bell", "code", "shield-alert", "file-text", "sparkles", "blocks",
 ]);
 const ALLOWED_PLATFORMS = new Set(["desktop", "h5", "mobile"]);
+const ALLOWED_ICON_STYLES = new Set(["filled", "outlined", "duotone", "minimal"]);
+const PREVIEW_ICON_KEYS = ["folder", "folderSrc", "ts", "js", "py", "html", "md", "json"];
 
 const FORBIDDEN_CSS_RE = /(?:url\s*\(|@import|expression\s*\(|javascript:|data:|<script|[;{}])/i;
 const ID_RE = /^[a-z0-9][a-z0-9-]{1,47}$/;
@@ -233,6 +236,75 @@ for (const dir of pluginDirs) {
   computedPlugins.set(data.id, { path: `plugins/${dir}/plugin.json`, sha256: sha256File(filePath), version: data.version });
 }
 
+// 3. Validate file icon themes
+const iconThemeDirs = existsSync(ICON_THEMES_DIR)
+  ? readdirSync(ICON_THEMES_DIR, { withFileTypes: true })
+      .filter((d) => d.isDirectory() && !d.name.startsWith("."))
+      .map((d) => d.name)
+      .sort()
+  : [];
+const seenIconThemeIds = new Set();
+const computedIconThemes = new Map();
+
+for (const dir of iconThemeDirs) {
+  const filePath = join(ICON_THEMES_DIR, dir, "icon-theme.json");
+  if (!existsSync(filePath)) {
+    errors.push(`icon-themes/${dir}: missing icon-theme.json`);
+    continue;
+  }
+  let data;
+  try {
+    data = JSON.parse(readFileSync(filePath, "utf8"));
+  } catch (err) {
+    errors.push(`icon-themes/${dir}/icon-theme.json: invalid JSON (${err.message})`);
+    continue;
+  }
+  const pfx = `icon-themes/${dir}/icon-theme.json`;
+  if (data.schemaVersion !== 1) errors.push(`${pfx}: schemaVersion must be 1`);
+  if (data.kind !== "icon-theme") errors.push(`${pfx}: kind must be "icon-theme"`);
+  if (!ID_RE.test(String(data.id ?? ""))) errors.push(`${pfx}: invalid id "${data.id}"`);
+  if (data.id !== dir) errors.push(`${pfx}: id "${data.id}" must match directory name "${dir}"`);
+  if (seenIconThemeIds.has(data.id)) errors.push(`${pfx}: duplicate icon-theme id "${data.id}"`);
+  seenIconThemeIds.add(data.id);
+  if (typeof data.name !== "string" || data.name.length < 2 || data.name.length > 48) errors.push(`${pfx}: invalid name`);
+  if (typeof data.nameZh !== "string" || data.nameZh.length < 1 || data.nameZh.length > 48) errors.push(`${pfx}: invalid nameZh`);
+  if (!SEMVER_RE.test(String(data.version ?? ""))) errors.push(`${pfx}: version must be semver`);
+  if (!data.author || typeof data.author.name !== "string" || !data.author.name.trim()) errors.push(`${pfx}: author.name required`);
+  if (data.author?.url && !String(data.author.url).startsWith("https://")) errors.push(`${pfx}: author.url must start with https://`);
+  if (!ALLOWED_LICENSES.has(data.license)) errors.push(`${pfx}: license "${data.license}" not allowed`);
+  if (typeof data.description !== "string" || data.description.length < 6) errors.push(`${pfx}: description too short`);
+  if (typeof data.descriptionZh !== "string" || data.descriptionZh.length < 4) errors.push(`${pfx}: descriptionZh too short`);
+  if (!Array.isArray(data.tags) || data.tags.length < 1 || data.tags.length > 8) errors.push(`${pfx}: invalid tags`);
+  if (!ALLOWED_ICON_STYLES.has(data.style)) errors.push(`${pfx}: invalid style "${data.style}"`);
+  if (!ALLOWED_ICON_STYLES.has(data.folderStyle)) errors.push(`${pfx}: invalid folderStyle "${data.folderStyle}"`);
+  if (!data.preview || typeof data.preview !== "object") errors.push(`${pfx}: preview missing`);
+  else {
+    if (!ALLOWED_ICON_STYLES.has(data.preview.style)) errors.push(`${pfx}: invalid preview.style`);
+    if (!ALLOWED_ICON_STYLES.has(data.preview.folderStyle)) errors.push(`${pfx}: invalid preview.folderStyle`);
+    for (const k of PREVIEW_ICON_KEYS) {
+      const val = String(data.preview[k] ?? "");
+      if (val !== "currentColor" && !HEX_RE.test(val)) errors.push(`${pfx}: preview.${k} must be hex color or currentColor`);
+    }
+  }
+  if (!data.palette || typeof data.palette !== "object" || Object.keys(data.palette).length === 0) {
+    errors.push(`${pfx}: palette required`);
+  } else {
+    for (const [k, v] of Object.entries(data.palette)) {
+      if (v !== "currentColor" && !HEX_RE.test(String(v))) errors.push(`${pfx}: palette.${k} invalid color`);
+    }
+  }
+  if (data.lightPalette) {
+    for (const [k, v] of Object.entries(data.lightPalette)) {
+      if (v !== "currentColor" && !HEX_RE.test(String(v))) errors.push(`${pfx}: lightPalette.${k} invalid color`);
+    }
+  }
+  computedIconThemes.set(data.id, {
+    path: `icon-themes/${dir}/icon-theme.json`,
+    sha256: sha256File(filePath),
+    version: data.version,
+  });
+}
+
 function checkIndexList(list, computed, label) {
   if (!Array.isArray(list)) {
     errors.push(`${label}: must be an array`);
@@ -257,6 +329,7 @@ if (!existsSync(EXTENSIONS_PATH)) {
   const ext = JSON.parse(readFileSync(EXTENSIONS_PATH, "utf8"));
   if (ext.schemaVersion !== 1) errors.push("extensions.json: schemaVersion must be 1");
   checkIndexList(ext.themes, computedThemes, "extensions.json#themes");
+  checkIndexList(ext.iconThemes ?? [], computedIconThemes, "extensions.json#iconThemes");
   checkIndexList(ext.plugins, computedPlugins, "extensions.json#plugins");
 }
 
@@ -274,4 +347,6 @@ if (errors.length > 0) {
   process.exit(1);
 }
 
-console.log(`OK: validated ${computedThemes.size} themes + ${computedPlugins.size} plugins + extensions.json & registry.json.`);
+console.log(
+  `OK: validated ${computedThemes.size} themes + ${computedIconThemes.size} icon themes + ${computedPlugins.size} plugins + extensions.json & registry.json.`,
+);

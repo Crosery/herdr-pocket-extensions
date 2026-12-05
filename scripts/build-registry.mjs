@@ -7,6 +7,7 @@ import { fileURLToPath } from "node:url";
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const THEMES_DIR = join(ROOT, "themes");
 const PLUGINS_DIR = join(ROOT, "plugins");
+const ICON_THEMES_DIR = join(ROOT, "icon-themes");
 const REGISTRY_PATH = join(ROOT, "registry.json");
 const EXTENSIONS_PATH = join(ROOT, "extensions.json");
 
@@ -78,6 +79,21 @@ const FEATURED_PLUGINS = new Set([
   "xiaoyang-uniflo",
   "webhook-feishu-bot",
   "prompt-code-reviewer",
+]);
+
+const ICON_THEME_ORDER = [
+  "vscode-symbols",
+  "tokyo-night-icons",
+  "rose-pine-icons",
+  "gruvbox-icons",
+  "nord-icons",
+  "dracula-icons",
+];
+
+const FEATURED_ICON_THEMES = new Set([
+  "vscode-symbols",
+  "tokyo-night-icons",
+  "rose-pine-icons",
 ]);
 
 function sortDirs(dirs, order) {
@@ -161,13 +177,47 @@ const plugins = pluginDirs.map((dir) => {
   };
 });
 
+const iconThemeDirs = existsSync(ICON_THEMES_DIR)
+  ? sortDirs(
+      readdirSync(ICON_THEMES_DIR, { withFileTypes: true })
+        .filter((d) => d.isDirectory() && !d.name.startsWith("."))
+        .map((d) => d.name),
+      ICON_THEME_ORDER,
+    )
+  : [];
+
+const iconThemes = iconThemeDirs.map((dir) => {
+  const filePath = join(ICON_THEMES_DIR, dir, "icon-theme.json");
+  const raw = readFileSync(filePath);
+  const data = JSON.parse(raw.toString("utf8"));
+  const sha256 = createHash("sha256").update(raw).digest("hex");
+  return {
+    id: data.id,
+    kind: "icon-theme",
+    name: data.name,
+    nameZh: data.nameZh,
+    version: data.version,
+    author: data.author,
+    license: data.license,
+    description: data.description,
+    descriptionZh: data.descriptionZh,
+    tags: data.tags,
+    featured: FEATURED_ICON_THEMES.has(data.id),
+    style: data.style,
+    folderStyle: data.folderStyle,
+    preview: data.preview,
+    path: `icon-themes/${dir}/icon-theme.json`,
+    sha256,
+  };
+});
+
 const updatedAt = new Date().toISOString().slice(0, 10) + "T00:00:00Z";
 const storeMeta = {
   id: "herdr-pocket-official",
   name: "Herdr Pocket Extensions",
   nameZh: "Herdr Pocket 官方扩展市场",
-  description: "Official themes and optional plugins marketplace for Herdr Pocket (Desktop, H5, HarmonyOS, Android & iOS).",
-  descriptionZh: "Herdr Pocket 官方扩展市场：统一提供主流双模式主题包与按需安装的功能插件。",
+  description: "Official themes, file icon themes, and optional plugins marketplace for Herdr Pocket (Desktop, H5, HarmonyOS, Android & iOS).",
+  descriptionZh: "Herdr Pocket 官方扩展市场：统一提供主流双模式配色主题、VS Code 风格文件图标主题与按需安装的功能插件。",
   homepage: "https://github.com/Crosery/herdr-pocket-extensions",
 };
 
@@ -176,6 +226,7 @@ const extensionsCatalog = {
   store: storeMeta,
   updatedAt,
   themes,
+  iconThemes,
   plugins,
 };
 
@@ -189,4 +240,6 @@ const legacyThemeRegistry = {
 
 writeFileSync(EXTENSIONS_PATH, JSON.stringify(extensionsCatalog, null, 2) + "\n", "utf8");
 writeFileSync(REGISTRY_PATH, JSON.stringify(legacyThemeRegistry, null, 2) + "\n", "utf8");
-console.log(`Built extensions.json (${themes.length} themes + ${plugins.length} plugins) and legacy registry.json.`);
+console.log(
+  `Built extensions.json (${themes.length} themes + ${iconThemes.length} icon themes + ${plugins.length} plugins) and legacy registry.json.`,
+);

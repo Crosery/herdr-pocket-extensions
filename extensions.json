@@ -4,11 +4,11 @@
     "id": "herdr-pocket-official",
     "name": "Herdr Pocket Extensions",
     "nameZh": "Herdr Pocket 官方扩展市场",
-    "description": "Official themes and optional plugins marketplace for Herdr Pocket (Desktop, H5, HarmonyOS, Android & iOS).",
-    "descriptionZh": "Herdr Pocket 官方扩展市场：统一提供主流双模式主题包与按需安装的功能插件。",
+    "description": "Official themes, file icon themes, and optional plugins marketplace for Herdr Pocket (Desktop, H5, HarmonyOS, Android & iOS).",
+    "descriptionZh": "Herdr Pocket 官方扩展市场：统一提供主流双模式配色主题、VS Code 风格文件图标主题与按需安装的功能插件。",
     "homepage": "https://github.com/Crosery/herdr-pocket-extensions"
   },
-  "updatedAt": "2026-11-30T00:00:00Z",
+  "updatedAt": "2026-12-05T00:00:00Z",
   "themes": [
     {
       "id": "minimal-white",
@@ -1246,6 +1246,234 @@
       },
       "path": "themes/cyberdream/theme.json",
       "sha256": "7ebdefe32bd57958a08a60c252029eb34eac35f7d3d11683832dc820fa23d4ff"
+    }
+  ],
+  "iconThemes": [
+    {
+      "id": "vscode-symbols",
+      "kind": "icon-theme",
+      "name": "Symbols Outline",
+      "nameZh": "Symbols 现代线框",
+      "version": "1.0.0",
+      "author": {
+        "name": "Herdr Pocket",
+        "url": "https://github.com/Crosery/herdr-pocket-extensions"
+      },
+      "license": "MIT",
+      "description": "Airy VS Code Symbols-inspired colored outline icons with clean geometric strokes and zero visual clutter.",
+      "descriptionZh": "致敬 VS Code Symbols 风格的轻盈彩色线框图标，通透利落、层次清晰。",
+      "tags": [
+        "vscode",
+        "symbols",
+        "outline",
+        "minimal",
+        "clean"
+      ],
+      "featured": true,
+      "style": "outlined",
+      "folderStyle": "outlined",
+      "preview": {
+        "style": "outlined",
+        "folderStyle": "outlined",
+        "folder": "#64748B",
+        "folderSrc": "#16A34A",
+        "ts": "#2563EB",
+        "js": "#CA8A04",
+        "py": "#0284C7",
+        "html": "#EA580C",
+        "md": "#3B82F6",
+        "json": "#D97706"
+      },
+      "path": "icon-themes/vscode-symbols/icon-theme.json",
+      "sha256": "d365d2b0075f011c0da5956a510c4cf837b7405ff569e1a3bf7b7b66f2de08a9"
+    },
+    {
+      "id": "tokyo-night-icons",
+      "kind": "icon-theme",
+      "name": "Tokyo Night Icons",
+      "nameZh": "Tokyo Night 霓虹",
+      "version": "1.0.0",
+      "author": {
+        "name": "Herdr Pocket",
+        "url": "https://github.com/Crosery/herdr-pocket-extensions"
+      },
+      "license": "MIT",
+      "description": "Electric Tokyo Night storm cobalt, violet, cyan and magenta semantic file icons with crisp daylight adaptation.",
+      "descriptionZh": "Tokyo Night 霓虹电光蓝紫配色图标，深色通透凌厉，浅色自动切换高对比日间版。",
+      "tags": [
+        "tokyo-night",
+        "neon",
+        "vscode",
+        "blue",
+        "purple"
+      ],
+      "featured": true,
+      "style": "filled",
+      "folderStyle": "filled",
+      "preview": {
+        "style": "filled",
+        "folderStyle": "filled",
+        "folder": "#7AA2F7",
+        "folderSrc": "#73DACA",
+        "ts": "#7AA2F7",
+        "js": "#E0AF68",
+        "py": "#2AC3DE",
+        "html": "#F7768E",
+        "md": "#BB9AF7",
+        "json": "#E0AF68"
+      },
+      "path": "icon-themes/tokyo-night-icons/icon-theme.json",
+      "sha256": "4334476d0642942cc51494ccb79c8d05742fea88871de4e29ae62ea1cd1a79ea"
+    },
+    {
+      "id": "rose-pine-icons",
+      "kind": "icon-theme",
+      "name": "Rosé Pine Icons",
+      "nameZh": "Rosé Pine 玫瑰松",
+      "version": "1.0.0",
+      "author": {
+        "name": "Herdr Pocket",
+        "url": "https://github.com/Crosery/herdr-pocket-extensions"
+      },
+      "license": "MIT",
+      "description": "Elegant Rosé Pine Dawn & Moon duotone icons with muted rose, pine teal, gold and iris accents.",
+      "descriptionZh": "雅致通透的 Rosé Pine 玫瑰粉、松青与鸢尾紫双色图标，与樱粉主题浑然一体。",
+      "tags": [
+        "rose-pine",
+        "pink",
+        "duotone",
+        "soft",
+        "vscode"
+      ],
+      "featured": true,
+      "style": "duotone",
+      "folderStyle": "duotone",
+      "preview": {
+        "style": "duotone",
+        "folderStyle": "duotone",
+        "folder": "#907AA9",
+        "folderSrc": "#286983",
+        "ts": "#286983",
+        "js": "#EA9D34",
+        "py": "#56949F",
+        "html": "#B4637A",
+        "md": "#907AA9",
+        "json": "#EA9D34"
+      },
+      "path": "icon-themes/rose-pine-icons/icon-theme.json",
+      "sha256": "6bc0b95137e6abf98e39693b31f72abb3f4c78803c691e6f57090c3a0d187858"
+    },
+    {
+      "id": "gruvbox-icons",
+      "kind": "icon-theme",
+      "name": "Gruvbox Retro",
+      "nameZh": "Gruvbox 暖色复古",
+      "version": "1.0.0",
+      "author": {
+        "name": "Herdr Pocket",
+        "url": "https://github.com/Crosery/herdr-pocket-extensions"
+      },
+      "license": "MIT",
+      "description": "Warm retro Gruvbox palette with earthy ochre, terracotta, sage green and mustard semantic icons.",
+      "descriptionZh": "复古温暖的 Gruvbox 大地色系文件图标，赤陶红、鼠尾草绿与芥末黄柔和耐看。",
+      "tags": [
+        "gruvbox",
+        "warm",
+        "retro",
+        "vscode"
+      ],
+      "featured": false,
+      "style": "filled",
+      "folderStyle": "filled",
+      "preview": {
+        "style": "filled",
+        "folderStyle": "filled",
+        "folder": "#A89984",
+        "folderSrc": "#98971A",
+        "ts": "#458588",
+        "js": "#D79921",
+        "py": "#458588",
+        "html": "#D65D0E",
+        "md": "#689D6A",
+        "json": "#D79921"
+      },
+      "path": "icon-themes/gruvbox-icons/icon-theme.json",
+      "sha256": "11b4c1c27fff89e1819229839b6b02d67c59516e9680dd13cb150d798ca45b7f"
+    },
+    {
+      "id": "nord-icons",
+      "kind": "icon-theme",
+      "name": "Nord Frost",
+      "nameZh": "Nord 北欧冰蓝",
+      "version": "1.0.0",
+      "author": {
+        "name": "Herdr Pocket",
+        "url": "https://github.com/Crosery/herdr-pocket-extensions"
+      },
+      "license": "MIT",
+      "description": "Calm Arctic Nord Frost & Aurora duotone file icons designed for long focus sessions.",
+      "descriptionZh": "冷静澄澈的 Nord 北欧极地冰蓝与极光双色文件图标，适合长时间专注编码。",
+      "tags": [
+        "nord",
+        "arctic",
+        "duotone",
+        "calm",
+        "vscode"
+      ],
+      "featured": false,
+      "style": "duotone",
+      "folderStyle": "duotone",
+      "preview": {
+        "style": "duotone",
+        "folderStyle": "duotone",
+        "folder": "#81A1C1",
+        "folderSrc": "#88C0D0",
+        "ts": "#5E81AC",
+        "js": "#D0A95B",
+        "py": "#5E81AC",
+        "html": "#D08770",
+        "md": "#81A1C1",
+        "json": "#D0A95B"
+      },
+      "path": "icon-themes/nord-icons/icon-theme.json",
+      "sha256": "a6e588eb0f6266cf870d31d55400b86008a54cac67765a7b1bbac703f79188ea"
+    },
+    {
+      "id": "dracula-icons",
+      "kind": "icon-theme",
+      "name": "Dracula Vivid",
+      "nameZh": "Dracula 暗夜紫魅",
+      "version": "1.0.0",
+      "author": {
+        "name": "Herdr Pocket",
+        "url": "https://github.com/Crosery/herdr-pocket-extensions"
+      },
+      "license": "MIT",
+      "description": "High-saturation Dracula purple, pink, cyan and emerald file icons with crisp daylight toning.",
+      "descriptionZh": "高饱和度 Dracula 紫粉青绿文件图标，辨识度极高，明暗模式均保持通透锐利。",
+      "tags": [
+        "dracula",
+        "purple",
+        "vivid",
+        "vscode"
+      ],
+      "featured": false,
+      "style": "filled",
+      "folderStyle": "filled",
+      "preview": {
+        "style": "filled",
+        "folderStyle": "filled",
+        "folder": "#8B7EC8",
+        "folderSrc": "#50FA7B",
+        "ts": "#8BE9FD",
+        "js": "#F1FA8C",
+        "py": "#BD93F9",
+        "html": "#FFB86C",
+        "md": "#FF79C6",
+        "json": "#F1FA8C"
+      },
+      "path": "icon-themes/dracula-icons/icon-theme.json",
+      "sha256": "ddd7b4f07ac7ca043f27d210616f845413ab94ea24e447deefdfd76b9a8e2d3e"
     }
   ],
   "plugins": [
