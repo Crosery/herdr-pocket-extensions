@@ -127,6 +127,17 @@ for (const dir of themeDirs) {
   if (!SEMVER_RE.test(String(data.version ?? ""))) errors.push(`${pfx}: version must be semver`);
   if (!data.author || typeof data.author.name !== "string" || !data.author.name.trim()) errors.push(`${pfx}: author.name is required`);
   if (data.author?.url && !String(data.author.url).startsWith("https://")) errors.push(`${pfx}: author.url must start with https://`);
+  if (data.upstream !== undefined) {
+    if (!data.upstream || typeof data.upstream !== "object" || Array.isArray(data.upstream)) {
+      errors.push(`${pfx}: upstream must be an object`);
+    } else {
+      if (typeof data.upstream.name !== "string" || !data.upstream.name.trim()) errors.push(`${pfx}: upstream.name required`);
+      if (typeof data.upstream.repoUrl !== "string" || !data.upstream.repoUrl.startsWith("https://")) {
+        errors.push(`${pfx}: upstream.repoUrl must start with https://`);
+      }
+      if (!ALLOWED_LICENSES.has(data.upstream.license)) errors.push(`${pfx}: upstream.license "${data.upstream.license}" not allowed`);
+    }
+  }
   if (!ALLOWED_LICENSES.has(data.license)) errors.push(`${pfx}: license "${data.license}" not allowed`);
   if (typeof data.description !== "string" || data.description.length < 6) errors.push(`${pfx}: description too short`);
   if (typeof data.descriptionZh !== "string" || data.descriptionZh.length < 4) errors.push(`${pfx}: descriptionZh too short`);
@@ -208,6 +219,17 @@ for (const dir of pluginDirs) {
   if (!SEMVER_RE.test(String(data.version ?? ""))) errors.push(`${pfx}: version must be semver`);
   if (!data.author || typeof data.author.name !== "string" || !data.author.name.trim()) errors.push(`${pfx}: author.name required`);
   if (data.author?.url && !String(data.author.url).startsWith("https://")) errors.push(`${pfx}: author.url must start with https://`);
+  if (data.upstream !== undefined) {
+    if (!data.upstream || typeof data.upstream !== "object" || Array.isArray(data.upstream)) {
+      errors.push(`${pfx}: upstream must be an object`);
+    } else {
+      if (typeof data.upstream.name !== "string" || !data.upstream.name.trim()) errors.push(`${pfx}: upstream.name required`);
+      if (typeof data.upstream.repoUrl !== "string" || !data.upstream.repoUrl.startsWith("https://")) {
+        errors.push(`${pfx}: upstream.repoUrl must start with https://`);
+      }
+      if (!ALLOWED_LICENSES.has(data.upstream.license)) errors.push(`${pfx}: upstream.license "${data.upstream.license}" not allowed`);
+    }
+  }
   if (!ALLOWED_LICENSES.has(data.license)) errors.push(`${pfx}: license "${data.license}" not allowed`);
   if (!ALLOWED_PLUGIN_CATEGORIES.has(data.category)) errors.push(`${pfx}: invalid category "${data.category}"`);
   if (!ALLOWED_PLUGIN_ICONS.has(data.icon)) errors.push(`${pfx}: invalid icon "${data.icon}"`);
@@ -271,6 +293,17 @@ for (const dir of iconThemeDirs) {
   if (!SEMVER_RE.test(String(data.version ?? ""))) errors.push(`${pfx}: version must be semver`);
   if (!data.author || typeof data.author.name !== "string" || !data.author.name.trim()) errors.push(`${pfx}: author.name required`);
   if (data.author?.url && !String(data.author.url).startsWith("https://")) errors.push(`${pfx}: author.url must start with https://`);
+  if (data.upstream !== undefined) {
+    if (!data.upstream || typeof data.upstream !== "object" || Array.isArray(data.upstream)) {
+      errors.push(`${pfx}: upstream must be an object`);
+    } else {
+      if (typeof data.upstream.name !== "string" || !data.upstream.name.trim()) errors.push(`${pfx}: upstream.name required`);
+      if (typeof data.upstream.repoUrl !== "string" || !data.upstream.repoUrl.startsWith("https://")) {
+        errors.push(`${pfx}: upstream.repoUrl must start with https://`);
+      }
+      if (!ALLOWED_LICENSES.has(data.upstream.license)) errors.push(`${pfx}: upstream.license "${data.upstream.license}" not allowed`);
+    }
+  }
   if (!ALLOWED_LICENSES.has(data.license)) errors.push(`${pfx}: license "${data.license}" not allowed`);
   if (typeof data.description !== "string" || data.description.length < 6) errors.push(`${pfx}: description too short`);
   if (typeof data.descriptionZh !== "string" || data.descriptionZh.length < 4) errors.push(`${pfx}: descriptionZh too short`);

@@ -1520,6 +1520,58 @@
       "sha256": "8e357f76b09c8ddee59d784f28890dd38cafaaf3fa15d5f31f8924f4b6bbe9b9"
     },
     {
+      "id": "computer-use",
+      "kind": "plugin",
+      "name": "Computer Use (OpenCU)",
+      "nameZh": "跨端桌面操控 (OpenCU)",
+      "version": "1.0.0",
+      "author": {
+        "name": "Herdr Pocket",
+        "url": "https://github.com/Crosery/herdr-pocket-extensions"
+      },
+      "upstream": {
+        "name": "Daily-AC/opencu",
+        "repoUrl": "https://github.com/Daily-AC/opencu",
+        "license": "MIT",
+        "copyright": "Copyright (c) 2026 OpenCU contributors",
+        "version": "0.9.2"
+      },
+      "license": "MIT",
+      "category": "capability",
+      "icon": "terminal",
+      "description": "Cross-platform desktop & Android automation powered by Daily-AC/opencu (MIT). Supports macOS background non-focus-stealing control, Windows/macOS/Android virtual desktops, floating live PiP, and human takeover/emergency stop.",
+      "descriptionZh": "基于 Daily-AC/opencu (MIT) 的跨平台桌面与 Android 应用操控，支持 macOS 后台不抢焦点控制、多端虚拟桌面与右上角浮窗实时观战",
+      "tags": [
+        "computer-use",
+        "opencu",
+        "desktop",
+        "android",
+        "automation",
+        "optional"
+      ],
+      "platforms": [
+        "desktop",
+        "h5",
+        "mobile"
+      ],
+      "featured": true,
+      "optional": true,
+      "requiresRelay": false,
+      "capability": {
+        "cli": "herdr-pocket plugin computer-use",
+        "tools": [
+          "cu.status",
+          "cu.doctor",
+          "cu.act",
+          "cu.takeover",
+          "cu.resume",
+          "cu.stop"
+        ]
+      },
+      "path": "plugins/computer-use/plugin.json",
+      "sha256": "24d666e0e7464726488d963caeec9f5b45dadd5607e27464950cfb3e887ac5e1"
+    },
+    {
       "id": "xiaoyang-herdr",
       "kind": "plugin",
       "name": "Herdr Orchestrator",

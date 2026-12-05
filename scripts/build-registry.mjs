@@ -59,6 +59,7 @@ const FEATURED_THEMES = new Set([
 
 const PLUGIN_ORDER = [
   "ai-browser",
+  "computer-use",
   "xiaoyang-herdr",
   "xiaoyang-uniflo",
   "xiaoyang-workspace",
@@ -75,6 +76,7 @@ const PLUGIN_ORDER = [
 
 const FEATURED_PLUGINS = new Set([
   "ai-browser",
+  "computer-use",
   "xiaoyang-herdr",
   "xiaoyang-uniflo",
   "webhook-feishu-bot",
@@ -125,6 +127,7 @@ const themes = themeDirs.map((dir) => {
     nameZh: data.nameZh,
     version: data.version,
     author: data.author,
+    ...(data.upstream ? { upstream: data.upstream } : {}),
     license: data.license,
     description: data.description,
     descriptionZh: data.descriptionZh,
@@ -159,6 +162,7 @@ const plugins = pluginDirs.map((dir) => {
     nameZh: data.nameZh,
     version: data.version,
     author: data.author,
+    ...(data.upstream ? { upstream: data.upstream } : {}),
     license: data.license,
     category: data.category,
     icon: data.icon,
@@ -198,6 +202,7 @@ const iconThemes = iconThemeDirs.map((dir) => {
     nameZh: data.nameZh,
     version: data.version,
     author: data.author,
+    ...(data.upstream ? { upstream: data.upstream } : {}),
     license: data.license,
     description: data.description,
     descriptionZh: data.descriptionZh,
